@@ -1,6 +1,7 @@
 recipe arroz-con-pollo
 name: Arroz con Pollo (Rice and Chicken)
 cuisine: caribbean
+kind: chicken
 servings: 6
 main: chicken-pieces
 

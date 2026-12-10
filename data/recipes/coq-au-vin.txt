@@ -1,6 +1,7 @@
 recipe coq-au-vin
 name: Coq au Vin
 cuisine: french
+kind: chicken
 servings: 4
 main: chicken-pieces
 

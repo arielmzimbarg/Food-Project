@@ -1,6 +1,7 @@
 recipe kung-pao-chicken
 name: Kung Pao Chicken
 cuisine: chinese
+kind: chicken
 servings: 4
 main: chicken-breast
 

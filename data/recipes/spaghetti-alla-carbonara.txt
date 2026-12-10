@@ -1,6 +1,7 @@
 recipe spaghetti-alla-carbonara
 name: Spaghetti alla Carbonara
 cuisine: italian
+kind: pasta
 servings: 6
 main: spaghetti
 

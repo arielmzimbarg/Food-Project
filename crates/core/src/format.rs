@@ -27,6 +27,7 @@
 //! recipe example
 //! name: Example
 //! cuisine: french
+//! kind: vegetable
 //! servings: 4
 //! main: onion
 //!
@@ -647,9 +648,10 @@ pub fn write_ingredients(ingredients: &[Ingredient]) -> String {
 // Recipes
 // ---------------------------------------------------------------------
 
-const RECIPE_KEYS: [&str; 11] = [
+const RECIPE_KEYS: [&str; 12] = [
     "name",
     "cuisine",
+    "kind",
     "servings",
     "main",
     "source-title",
@@ -892,6 +894,14 @@ pub fn parse_recipe(
             None
         }
     });
+    let kind = required(&fields, "kind", header, &mut errs).and_then(|(n, v)| {
+        if is_id(v) {
+            Some(v.to_string())
+        } else {
+            errs.add(n, format!("invalid kind '{v}': {ID_RULE}"));
+            None
+        }
+    });
     let servings = required(&fields, "servings", header, &mut errs).and_then(|(n, v)| {
         match parse_u32(v) {
             Some(s) if s >= 1 => Some(s),
@@ -956,6 +966,7 @@ pub fn parse_recipe(
             id: RecipeId(id?),
             name: name?,
             cuisine: cuisine?,
+            kind: kind?,
             main_ingredient: main?,
             servings: servings?,
             lines,
@@ -980,6 +991,7 @@ pub fn write_recipe(recipe: &Recipe) -> String {
     out.push_str(&format!("recipe {}\n", recipe.id.0));
     out.push_str(&format!("name: {}\n", recipe.name));
     out.push_str(&format!("cuisine: {}\n", recipe.cuisine));
+    out.push_str(&format!("kind: {}\n", recipe.kind));
     out.push_str(&format!("servings: {}\n", recipe.servings));
     out.push_str(&format!("main: {}\n", recipe.main_ingredient.0));
     out.push('\n');
@@ -1079,6 +1091,7 @@ yield: 87.5%
 recipe example
 name: Example onions
 cuisine: french
+kind: vegetable
 servings: 4
 main: onion
 
@@ -1259,6 +1272,7 @@ steps
         let recipe = parse_recipe("r.txt", RECIPE, &ingredients()).unwrap();
         assert_eq!(recipe.id.0, "example");
         assert_eq!(recipe.servings, 4);
+        assert_eq!(recipe.kind, "vegetable");
         assert_eq!(recipe.main_ingredient.0, "onion");
         assert_eq!(recipe.source.license, License::CcBySa40);
         assert_eq!(recipe.source.changes, "Converted to metric units: reworded | the steps.");
@@ -1360,6 +1374,7 @@ steps
         check(1, "recipe Example", "invalid recipe id");
         check(1, "example", "expected 'recipe <id>'");
         check(l("cuisine:"), "cuisine: French", "invalid cuisine");
+        check(l("kind:"), "kind: Root Vegetable", "invalid kind");
         check(l("servings:"), "servings: 0", "1 or more");
         check(l("servings:"), "servings: four", "1 or more");
         check(l("main:"), "main: leek", "unknown main ingredient 'leek'");

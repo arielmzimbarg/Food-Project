@@ -1,6 +1,7 @@
 recipe chicken-cacciatore
 name: Chicken Cacciatore
 cuisine: italian
+kind: chicken
 servings: 4
 main: chicken-pieces
 

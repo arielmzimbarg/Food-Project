@@ -57,6 +57,7 @@ mod tests {
             id: RecipeId("example-salted-chicken".to_string()),
             name: "Example salted chicken".to_string(),
             cuisine: "example".to_string(),
+            kind: "chicken".to_string(),
             main_ingredient: chicken.id.clone(),
             servings: 4,
             lines: vec![

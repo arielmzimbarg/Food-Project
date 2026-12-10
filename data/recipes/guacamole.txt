@@ -1,6 +1,7 @@
 recipe guacamole
 name: Guacamole
 cuisine: mexican
+kind: vegetable
 servings: 4
 main: avocado
 

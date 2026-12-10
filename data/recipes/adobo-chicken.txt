@@ -1,6 +1,7 @@
 recipe adobo-chicken
 name: Adobo Chicken
 cuisine: filipino
+kind: chicken
 servings: 4
 main: chicken-pieces
 

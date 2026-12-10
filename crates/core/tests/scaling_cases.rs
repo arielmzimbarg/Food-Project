@@ -45,6 +45,7 @@ fn parse_cases() -> Vec<Case> {
             id: RecipeId("case".to_string()),
             name: "Case".to_string(),
             cuisine: "test".to_string(),
+            kind: "test".to_string(),
             main_ingredient: id.clone(),
             servings: from,
             lines: vec![RecipeLine {

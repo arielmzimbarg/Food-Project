@@ -1,6 +1,7 @@
 recipe chicken-curry
 name: Chicken Curry
 cuisine: indian
+kind: chicken
 servings: 8
 main: chicken-pieces
 

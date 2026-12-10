@@ -119,6 +119,11 @@ pub struct Recipe {
     pub name: String,
     /// Lower-case cuisine name, for example `french`.
     pub cuisine: String,
+    /// The kind of food a user picks to find this recipe, for example
+    /// `chicken`, `beef`, `fish`, `rice` or `beans`. Several main
+    /// ingredients share one kind (chicken breast and chicken thigh are
+    /// both `chicken`).
+    pub kind: String,
     /// The ingredient a user picks to find this recipe. Must be one of
     /// `lines`.
     pub main_ingredient: IngredientId,

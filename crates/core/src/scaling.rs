@@ -372,6 +372,7 @@ mod tests {
             id: RecipeId("test".to_string()),
             name: "Test".to_string(),
             cuisine: "test".to_string(),
+            kind: "chicken".to_string(),
             main_ingredient: IngredientId("chicken".to_string()),
             servings: 4,
             lines: vec![

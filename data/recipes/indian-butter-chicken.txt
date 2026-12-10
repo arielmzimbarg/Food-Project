@@ -1,6 +1,7 @@
 recipe indian-butter-chicken
 name: Indian Butter Chicken
 cuisine: indian
+kind: chicken
 servings: 4
 main: chicken-thigh
 

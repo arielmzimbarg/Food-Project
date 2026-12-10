@@ -1,6 +1,7 @@
 recipe ratatouille
 name: Ratatouille
 cuisine: french
+kind: vegetable
 servings: 4
 main: eggplant
 
