@@ -1,0 +1,37 @@
+recipe ratatouille
+name: Ratatouille
+cuisine: french
+servings: 4
+main: eggplant
+
+source-title: Cookbook:Ratatouille I (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Ratatouille_I
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Ratatouille_I&oldid=4514115
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Chose 4 servings from the range 3-4 and 15 minutes from the range 10-20. Salt, pepper and herbs are "to taste" in the ingredient list; we used the amounts the source suggests in its steps. The source gives no amount of olive oil; we chose 3 tbsp. Converted inches to cm. Used Herbes de Provence and dropped the basil alternative and the notes. Reworded the steps and added our own time estimates where the source gives none. Added scaling rules.
+
+ingredients
+3 tbsp olive-oil | reduced | enough to cover the bottom of the casserole, plus more if needed
+1 each onion | linear | chopped
+1 each garlic | linear | clove, chopped, or to taste
+1 each eggplant | linear
+1 each bell-pepper | linear | green, red, yellow or a mix
+2 each zucchini | linear
+6 each tomato | linear | medium, ripe, peeled and seeded
+1 tsp salt | reduced | or to taste
+0.5 tsp black-pepper | reduced | or to taste
+1 tbsp herbes-de-provence | reduced | or to taste
+
+steps
+2 min | active | casserole | Put a large casserole on medium heat. When it is hot, add enough olive oil to just cover the bottom.
+10 min | active | cutting-board, knife | Cut the zucchini and eggplant into slices about 1 cm thick, then into rectangles of about 7 by 2.5 cm, and add them to the casserole.
+8 min | active | casserole | Sauté the slices until light brown, then take them out and set aside.
+5 min | active | cutting-board, knife | Chop the onion and garlic. Cut the bell pepper into strips or dice.
+10 min | active | casserole | Add a little more oil if needed and cook the onion and pepper slowly for about 10 minutes, until tender but not brown. Stir in the garlic.
+10 min | active | cutting-board, knife, casserole | Peel and seed the tomatoes, dice or quarter them and add them to the casserole with a little of the salt to bring out their juice. Cover and lower the heat.
+5 min | passive | casserole | After five minutes, check that the tomatoes have given enough juice to almost cover the vegetables. If not, add a little water.
+1 min | active | casserole | Add the rest of the salt, the pepper and the Herbes de Provence.
+15 min | passive | casserole | Return the zucchini and eggplant and fold them in gently. Cover and simmer on low heat until the vegetables are tender but still whole, 10 to 20 minutes.
+15 min | active | casserole | Remove the lid, raise the heat a little and cook for another 15 minutes, basting often, until most of the liquid has evaporated.

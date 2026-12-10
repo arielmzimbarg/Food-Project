@@ -1,0 +1,56 @@
+recipe chicken-curry
+name: Chicken Curry
+cuisine: indian
+servings: 8
+main: chicken-pieces
+
+source-title: Cookbook:Chicken Curry (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Chicken_Curry
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Chicken_Curry&oldid=4615182
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (4 lb chicken to 1.8 kg) and wrote a pinch as 1/8 tsp. Garlic and ginger paste are entered as garlic and ginger; unspecified mint as dried mint. The source lists 2 tsp curry powder twice in the curry section; kept one. The source uses fresh coriander without an amount and never says when the tomatoes go in; we chose 2 tbsp coriander and add the tomatoes with the yogurt. Reworded the steps and added our own time estimates where the source gives none. Added scaling rules.
+
+ingredients
+1.8 kg chicken-pieces | linear | cut into small pieces
+1.5 tsp salt | reduced | marinade
+0.5 tsp chili-powder | reduced | marinade
+0.125 tsp turmeric | reduced | marinade, a pinch
+100 ml coconut-yogurt | linear | marinade
+1.5 tsp ground-coriander | reduced | marinade
+0.5 tsp garlic | linear | marinade, as paste
+1.5 tsp ginger | linear | marinade, as paste
+1 tsp chili-powder | reduced | marinade
+1 tsp garam-masala | reduced | marinade
+1 tsp paprika | reduced | marinade
+1 tsp ground-cumin | reduced | marinade
+1 tsp ground-cinnamon | reduced | marinade
+1 tsp fenugreek-leaves | reduced | marinade
+1 tsp curry-powder | reduced | marinade
+0.5 each lemon | linear | marinade, juice only
+0.5 tsp dried-mint | reduced | marinade
+1 tbsp coconut-oil | linear
+500 g tomato | linear | diced
+150 ml coconut-yogurt | linear
+200 g potato | linear
+2 tsp curry-powder | reduced
+1 each onion | linear | medium, finely chopped
+1 tsp ginger | linear | as paste
+0.5 tsp garlic | linear | as paste
+1 tsp mustard-seeds | reduced
+1 tsp cumin-seeds | reduced
+1 tsp fennel-seeds | reduced
+2 tbsp cilantro | linear optional | finely chopped, to finish
+
+steps
+15 min | active | cutting-board, knife, bowl | Clean the chicken and cut it into small pieces. Mix it well with all the marinade ingredients.
+30 min | passive | bowl | Set the chicken aside for 30 minutes so the flavours soak in.
+2 min | active | large-pan | Fry the cumin, fennel and mustard seeds in the coconut oil over medium heat.
+1 min | active | large-pan | Add the remaining garlic and ginger paste and fry.
+8 min | active | large-pan | Add the finely chopped onion and fry.
+5 min | active | large-pan | Add the potatoes and fry.
+10 min | active | frying-pan | Meanwhile, in a separate pan, sear the chicken in batches and set it aside.
+2 min | active | large-pan | When the onion is golden brown, add the seared chicken.
+40 min | passive | large-pan | Add the curry powder, tomatoes and coconut yogurt, turn the heat to low and cook for 35 to 40 minutes.
+2 min | active | - | Stir in the chopped fresh coriander and a dash of lemon juice. Serve with rice or naan.

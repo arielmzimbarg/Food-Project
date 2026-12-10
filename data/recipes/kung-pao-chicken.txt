@@ -1,0 +1,47 @@
+recipe kung-pao-chicken
+name: Kung Pao Chicken
+cuisine: chinese
+servings: 4
+main: chicken-breast
+
+source-title: Cookbook:Kung Pao Chicken (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Kung_Pao_Chicken
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Kung_Pao_Chicken&oldid=4518961
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (1 lb chicken to 450 g, 1/2 cup peanuts to 75 g, 5 oz can to 140 g, inches to cm). Chose rice wine over sherry and 8 dried chiles from the range 5-10. Reworded and merged the steps and added our own time estimates where the source gives none. Added scaling rules. Dropped the serving note and warnings.
+
+ingredients
+450 g chicken-breast | linear | cut into 2.5 cm cubes
+2 tbsp oyster-sauce | linear
+2 tbsp rice-wine | linear
+1 tsp cornstarch | linear | for the marinade
+4 tbsp vegetable-oil | linear
+75 g peanuts | linear
+8 each dried-chili | reduced | whole
+0.25 tsp chili-flakes | reduced
+1 tsp garlic | linear | crushed
+1 each bell-pepper | linear | green, cut into 1 cm dice
+1 each bell-pepper | linear | red, cut into 1 cm dice
+140 g bamboo-shoots | linear optional | sliced, drained
+3 each celery | linear | chopped
+4 each green-onion | linear | cut into 1 cm pieces, green tops included
+2 tbsp soy-sauce | linear
+2 tbsp rice-vinegar | linear
+4 tbsp chicken-stock | linear
+1 tsp garlic-powder | reduced
+1 tsp sugar | linear
+1 tsp cornstarch | linear | for the sauce
+1 tsp sesame-oil | reduced
+2 tsp hoisin-sauce | linear
+
+steps
+10 min | active | cutting-board, knife | Cut the chicken and the vegetables and measure out everything before you start cooking.
+30 min | passive | bowl | Mix the chicken with the oyster sauce, rice wine and the marinade cornstarch. Stir well and leave to marinate for half an hour.
+2 min | active | bowl | In another bowl mix the soy sauce, rice vinegar, stock, garlic powder, sugar, the sauce cornstarch, sesame oil and hoisin sauce. Stir out any lumps and set aside.
+2 min | active | wok | Heat a wok or large frying pan until drops of water bead up and dance on it. Add the oil and wait a few seconds for it to heat.
+1 min | active | wok | Add the peanuts, dried chiles, chili flakes and garlic and stir-fry for 30 seconds.
+4 min | active | wok | Add the chicken with its marinade and stir-fry for about 4 minutes, until cooked through.
+3 min | active | wok | Add the bell peppers, bamboo shoots, celery and green onions and stir-fry for 2 to 3 minutes.
+2 min | active | wok | Stir the sauce and pour it in. Once it boils, cook for about 1 minute until it thickens, stirring to coat everything. Serve at once.

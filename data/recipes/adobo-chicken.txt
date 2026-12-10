@@ -1,0 +1,29 @@
+recipe adobo-chicken
+name: Adobo Chicken
+cuisine: filipino
+servings: 4
+main: chicken-pieces
+
+source-title: Cookbook:Adobo Chicken (Philippine) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Adobo_Chicken_(Philippine)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Adobo_Chicken_(Philippine)&oldid=4630209
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives. The source gives no servings, no times and no amount of frying oil; we chose 4 servings, our own time estimates and 3 tbsp oil. Wrote 6-8 chicken pieces as 1 kg and chose 2 bay leaves from the range 1-2. Reworded and merged the steps. Added scaling rules. Dropped the balsamic vinegar variant and some of the serving suggestions.
+
+ingredients
+1 kg chicken-pieces | linear | 6 to 8 pieces, preferably legs and wings
+80 ml coconut-vinegar | linear
+60 ml soy-sauce | linear
+4 each garlic | linear | cloves, crushed
+2 each bay-leaf | fixed
+0.5 tsp black-peppercorns | reduced | freshly cracked, not ground
+3 tbsp vegetable-oil | fixed | for frying
+
+steps
+25 min | passive | large-pot | Put the chicken, garlic, pepper, soy sauce and vinegar in a pot, bring to a boil and cook until the chicken is cooked.
+5 min | passive | colander | Drain the chicken in a colander. Keep the pot with the soy sauce and vinegar.
+8 min | active | frying-pan | When the chicken has stopped dripping, fry it in hot oil over medium heat, browning it on all sides. Have a lid ready for splatters.
+15 min | passive | large-pot | Put the chicken back in the pot, bring to a simmer and add the bay leaves. Cook until the sauce has largely evaporated.
+1 min | active | - | Serve over hot steamed rice.

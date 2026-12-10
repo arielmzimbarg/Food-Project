@@ -1,0 +1,39 @@
+recipe indian-butter-chicken
+name: Indian Butter Chicken
+cuisine: indian
+servings: 4
+main: chicken-thigh
+
+source-title: Cookbook:Indian Butter Chicken I (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Indian_Butter_Chicken_I
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Indian_Butter_Chicken_I&oldid=4510142
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted 1/2 cup yoghurt to 120 ml. Chose single values where the source gives ranges: 4 servings (4 to 6), 450 g chicken (400-500 g), 3 garlic cloves (2-3), 2 tsp chile powder (2-3), 150 g tomato paste (100-200 g). Used boneless thighs and lemon; dropped the bone-in and lime alternatives and the optional extra tandoori masala at the end. Reworded the steps and added our own time estimates where the source gives none. Added scaling rules.
+
+ingredients
+450 g chicken-thigh | linear | cut into small cubes
+50 g tandoori-masala | reduced
+120 ml yogurt | linear | unsweetened
+1 each lemon | linear | small, juiced
+2 tbsp butter | linear
+1 each onion | linear | large, finely sliced
+0.25 tsp ground-cinnamon | reduced optional
+3 each garlic | linear | cloves, crushed
+2 tsp ginger | linear | grated
+1 tsp turmeric | reduced
+1 tbsp ground-coriander | reduced
+2 tsp chili-powder | reduced
+150 g tomato-paste | linear
+100 g cream | linear
+
+steps
+10 min | active | cutting-board, knife | Trim the chicken and cut it into small cubes.
+5 min | active | bowl | In a big bowl combine the tandoori masala, yogurt, lemon juice and chicken. Massage well so all the chicken is evenly coated.
+30 min | passive | bowl | Cover and set aside for at least half an hour.
+8 min | active | large-pan | Heat a large pan until evenly hot and melt the butter until frothy. Add the onion and cinnamon and fry lightly until the onion is soft and starting to brown.
+3 min | active | large-pan | Stir in the garlic and ginger, then the turmeric, chili powder and coriander, and cook over medium heat.
+5 min | active | large-pan | Add the chicken and cook, stirring constantly, until it has turned white. This does not take long; do not overcook it.
+2 min | active | large-pan | Mix in the tomato paste, add the cream and heat through.
+10 min | passive | large-pan | Cover and simmer for just over 10 minutes.

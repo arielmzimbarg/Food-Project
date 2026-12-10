@@ -1,0 +1,33 @@
+recipe spaghetti-alla-carbonara
+name: Spaghetti alla Carbonara
+cuisine: italian
+servings: 6
+main: spaghetti
+
+source-title: Cookbook:Spaghetti alla Carbonara (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Spaghetti_alla_Carbonara
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Spaghetti_alla_Carbonara&oldid=4684601
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already mostly metric; wrote the cups of pasta water as ml and rounded 178 ml of each cheese to 180 ml. Chose 225 g pancetta from the range 225-500 g and 3 tbsp oil from the range 3-4. The 5 egg yolks are entered as 5 eggs. The source gives no amount of salt; we chose 1 tbsp for the pasta water. Dropped the optional peas, the history section and the wine note. Reworded the steps and added our own time estimates where the source gives none. Added scaling rules.
+
+ingredients
+450 g spaghetti | linear
+225 g pancetta | linear | or guanciale, diced into 2.5 cm pieces
+5 each egg | linear | yolks only
+180 ml pecorino-romano | linear | grated
+180 ml parmesan | linear | grated
+3 tbsp olive-oil | linear | extra-virgin
+0.5 tbsp black-pepper | reduced | freshly ground
+1 tbsp salt | reduced | for the pasta water, or to taste
+
+steps
+5 min | active | cutting-board, knife | Dice the pancetta into 2.5 cm pieces.
+10 min | passive | large-pot | Bring a big pot of water to a boil, adding the salt when it begins to simmer.
+10 min | passive | large-pot | Cook the spaghetti until al dente. Reserve 240 ml of the cooking water.
+10 min | active | skillet | While the spaghetti cooks, heat the olive oil in a large skillet over medium-high heat. Add the pancetta and cook for about 10 minutes over low heat, until it has given up most of its fat but is still chewy and barely browned.
+3 min | active | bowl | In a bowl, slowly whisk about 120 ml of the pasta water into the egg yolks. Add the grated cheeses and mix thoroughly with a fork.
+1 min | active | skillet, colander | Drain the spaghetti and move it straight to the skillet with the pancetta. Toss and turn off the heat.
+2 min | active | skillet | Add the egg and cheese mixture while stirring in the remaining pasta water to thin the sauce into an emulsion.
+1 min | active | skillet | Add the pepper and toss everything to coat the pasta.

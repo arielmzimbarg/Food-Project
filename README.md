@@ -152,5 +152,29 @@ The full list is in [CLAUDE.md](CLAUDE.md). In short:
 
 ## Recipe sources and credits
 
-No recipes have been committed yet. Every source will be listed here with
-its link, license and authors when the recipes are committed.
+All ten sample recipes are adapted from the
+[Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents),
+whose text is available under the
+[Creative Commons Attribution-ShareAlike 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/).
+The authors are the Wikibooks contributors; the history of each page lists
+them. Each link below goes to the exact version that was read on
+2026-12-10. No images were taken from the sources.
+
+| Recipe file | Source page (permanent link) | Authors | License |
+| --- | --- | --- | --- |
+| `adobo-chicken.txt` | [Cookbook:Adobo Chicken (Philippine)](https://en.wikibooks.org/w/index.php?title=Cookbook:Adobo_Chicken_(Philippine)&oldid=4630209) | Wikibooks contributors | CC BY-SA 4.0 |
+| `arroz-con-pollo.txt` | [Cookbook:Arroz con Pollo (Rice and Chicken)](https://en.wikibooks.org/w/index.php?title=Cookbook:Arroz_con_Pollo_(Rice_and_Chicken)&oldid=4513920) | Wikibooks contributors | CC BY-SA 4.0 |
+| `chicken-cacciatore.txt` | [Cookbook:Chicken Cacciatore](https://en.wikibooks.org/w/index.php?title=Cookbook:Chicken_Cacciatore&oldid=4540895) | Wikibooks contributors | CC BY-SA 4.0 |
+| `chicken-curry.txt` | [Cookbook:Chicken Curry](https://en.wikibooks.org/w/index.php?title=Cookbook:Chicken_Curry&oldid=4615182) | Wikibooks contributors | CC BY-SA 4.0 |
+| `coq-au-vin.txt` | [Cookbook:Coq au Vin I](https://en.wikibooks.org/w/index.php?title=Cookbook:Coq_au_Vin_I&oldid=4610547) | Wikibooks contributors | CC BY-SA 4.0 |
+| `guacamole.txt` | [Cookbook:Guacamole I](https://en.wikibooks.org/w/index.php?title=Cookbook:Guacamole_I&oldid=4636788) | Wikibooks contributors | CC BY-SA 4.0 |
+| `indian-butter-chicken.txt` | [Cookbook:Indian Butter Chicken I](https://en.wikibooks.org/w/index.php?title=Cookbook:Indian_Butter_Chicken_I&oldid=4510142) | Wikibooks contributors | CC BY-SA 4.0 |
+| `kung-pao-chicken.txt` | [Cookbook:Kung Pao Chicken](https://en.wikibooks.org/w/index.php?title=Cookbook:Kung_Pao_Chicken&oldid=4518961) | Wikibooks contributors | CC BY-SA 4.0 |
+| `ratatouille.txt` | [Cookbook:Ratatouille I](https://en.wikibooks.org/w/index.php?title=Cookbook:Ratatouille_I&oldid=4514115) | Wikibooks contributors | CC BY-SA 4.0 |
+| `spaghetti-alla-carbonara.txt` | [Cookbook:Spaghetti alla Carbonara](https://en.wikibooks.org/w/index.php?title=Cookbook:Spaghetti_alla_Carbonara&oldid=4684601) | Wikibooks contributors | CC BY-SA 4.0 |
+
+What we changed is recorded in each file on its `source-changes:` line:
+in general, amounts were converted to metric, single values were chosen
+where the source gives a range or no amount, the steps were reworded with
+time estimates, and a scaling rule was added to every ingredient line.
+The recipe files are licensed CC BY-SA 4.0; see `data/recipes/LICENSE`.

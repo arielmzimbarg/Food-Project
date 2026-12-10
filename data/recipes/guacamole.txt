@@ -1,0 +1,33 @@
+recipe guacamole
+name: Guacamole
+cuisine: mexican
+servings: 4
+main: avocado
+
+source-title: Cookbook:Guacamole I (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Guacamole_I
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Guacamole_I&oldid=4636788
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Spoon measures kept as metric spoons. The source gives no servings; we chose 4. The source has two overlapping chile lines with alternatives; we kept 2 chopped jalapeños and dropped the crushed red pepper, cayenne and serrano alternatives and the second chile line. The source garnishes with cilantro without listing it; we added it as an optional line. Reworded the steps and added our own time estimates. Added scaling rules. Dropped the notes.
+
+ingredients
+4 each avocado | linear
+2 tbsp pico-de-gallo | linear
+0.5 each lime | linear | juice only
+2 each jalapeno | reduced | chopped
+1 tsp salt | reduced
+4 tsp olive-oil | linear
+1.5 tsp garlic | linear | minced
+0.5 tsp black-pepper | reduced
+1 tbsp cilantro | fixed optional | a sprig, to garnish
+
+steps
+3 min | active | cutting-board, knife | Halve and pit the avocados.
+2 min | active | knife | Score the flesh in a criss-cross pattern without cutting through the skin.
+1 min | active | bowl | Scoop the flesh of half of the avocados into a mixing bowl with a large spoon.
+1 min | active | bowl | Add the lime juice and stir to coat the avocado evenly.
+2 min | active | bowl | Stir in the pico de gallo, garlic, oil, jalapeño, salt and black pepper, mashing and tossing until thoroughly mixed.
+1 min | active | bowl | Scoop in the remaining avocado and toss gently. It is right when more large pieces than mash remain.
+1 min | active | - | Garnish with a sprig of cilantro.

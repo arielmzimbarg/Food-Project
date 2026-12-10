@@ -1,0 +1,35 @@
+recipe coq-au-vin
+name: Coq au Vin
+cuisine: french
+servings: 4
+main: chicken-pieces
+
+source-title: Cookbook:Coq au Vin I (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Coq_au_Vin_I
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Coq_au_Vin_I&oldid=4610547
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already metric. Chose 4 servings from the range 4-6 and 75 minutes from the range 1 to 1.5 hours. The source gives no amount for the olive oil; we chose 2 tbsp. The source lists thyme but never adds it; we add it with the basil. Dropped the remark about giblets, blood and marrow. Reworded the steps and added our own time estimates where the source gives none. Added scaling rules.
+
+ingredients
+1.5 kg chicken-pieces | linear | jointed, or drumsticks, thighs and breasts
+1 each onion | linear | diced
+1 each carrot | linear | chopped
+3 tbsp flour | linear
+0.5 tsp salt | reduced
+0.25 tsp black-pepper | reduced
+200 g mushroom | linear | small
+240 ml red-wine | linear
+1 each garlic | linear | clove, minced
+1 tsp basil | reduced | fresh, chopped
+1 tsp thyme | reduced | fresh or dried
+2 tbsp olive-oil | fixed | for sautéing
+
+steps
+5 min | active | bowl | Mix the flour, salt and pepper. Coat the chicken, onion and carrot in the mixture and set aside.
+5 min | active | skillet | Sauté the mushrooms in a little of the oil and set aside.
+10 min | active | skillet | Brown the chicken a few pieces at a time and set aside.
+5 min | active | skillet | Brown the onion and carrot.
+3 min | active | casserole | Put the chicken into a large casserole over medium-high heat with the onion, carrot and mushrooms. Combine the wine, garlic, basil and thyme and pour over the chicken.
+75 min | passive | casserole | Cover and cook until the chicken is done, 1 to 1.5 hours, stirring occasionally.
