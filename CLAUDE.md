@@ -1,6 +1,14 @@
 # Project rules
 
-A meal planning and shopping tool. These rules apply to every change.
+A seeded, deterministic grocery-market engine. Made-up households plan
+weekly meals under a budget and shop with an exact trip optimizer (packs,
+promotions, store splits, route, fuel). Their purchases become made-up
+NFC-e-style receipts. A rule-based matcher recovers diets and store
+catchments from the receipts. The company question, "where would a new
+store or product win?", is answered by re-running every household's
+optimizer with the change. The plan and sizes are in the README.
+
+These rules apply to every change.
 
 ## Build
 
@@ -31,13 +39,31 @@ A meal planning and shopping tool. These rules apply to every change.
 
 ## Made-up world
 
-- Prices, markets, stores, the city and everything else are made up.
-  Never use real store names, real prices or real places.
+- Prices, markets, stores, households, the city and everything else are
+  made up. Never use real store names, real prices or real places.
+- Receipts follow the layout of a Brazilian NFC-e but are made up. Store
+  names, tax IDs (CNPJ, CPF) and access keys must be invented and plainly
+  fake; never use or imitate a real one.
+- Real data comes much later, and only when the user asks.
 
 ## No machine learning
 
-- No machine learning anywhere. Matching and recommendations are
+- No machine learning anywhere. The matcher and recommendations are
   rule-based.
+
+## Optimizer and checks
+
+- The trip optimizer is exact. It must match a brute-force search on
+  small cities and never be worse than buying everything at the nearest
+  store on large ones.
+- Never replace the exact answer with an approximate one silently. If it
+  is too slow, report the measured time and shrink the city; any
+  heuristic result must be labelled with its gap to a lower bound.
+- The matcher must recover the generator's hidden truth (diets and store
+  catchments). The pass threshold is agreed with the user once the
+  receipt generator exists.
+- The new-store or new-product question is answered by re-running the
+  households' optimizers with the change, not by a separate estimate.
 
 ## Numbers
 
@@ -78,5 +104,8 @@ A meal planning and shopping tool. These rules apply to every change.
 
 - Define the data model first and show it to the user before writing
   logic.
-- Not built yet, do not start without being asked: market services, maps
-  service, product matching, shopping optimizer, cooking timeline.
+- Build order: world generator and exact optimizer, then the receipt
+  generator, then the matcher, then the new-store analysis and a web
+  view. None of these is built yet; do not start one without being asked.
+- The cooking timeline from the first plan is dropped unless the user
+  brings it back.

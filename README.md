@@ -1,17 +1,60 @@
 # Food Project
 
-A meal planning and shopping tool. You pick a main ingredient, the number
-of people, a cuisine, the time you have and a budget. The tool offers
-recipes, scales the one you choose, finds the ingredients across several
-markets, and (later) plans the cheapest shopping route including fuel.
+A seeded, deterministic grocery-market engine in Rust.
 
-Everything about the world is made up: the city, the markets, the stores
-and the prices. The recipes are real and come only from openly licensed
-or public-domain sources, credited below.
+Made-up households plan their weekly meals under a budget. Each one shops
+with an exact optimizer that chooses packages, promotions, which stores to
+visit and the route between them, counting fuel, in integer money. Their
+purchases become made-up receipts in the style of a Brazilian NFC-e. A
+rule-based matcher then reads the receipts and recovers each household's
+diet and each store's catchment. On top sits a company question: where
+would a new store or a new product win? It is answered by running every
+household's optimizer again with the change in place.
+
+The idea behind it: the cheapest basket is rarely in one store, and a
+cheaper store across town can cost more once you count the drive.
+
+Everything about the world is made up: the city, the households, the
+markets, the stores, the prices and the receipts. The recipes are real and
+come only from openly licensed or public-domain sources, credited below.
+Real data comes much later, if at all.
+
+## Plan
+
+| Session | Piece |
+| --- | --- |
+| 0 (done) | Foundation: data model, units, scaling, data formats, sample ingredients and recipes |
+| 1 | World generator (city, stores, products, prices, promotions, households) and the exact trip optimizer |
+| 2 | Receipt generator: households shop week by week and produce receipts |
+| 3 | Matcher: recover diets and store catchments from the receipts |
+| 4 | New-store and new-product analysis, and a web view |
+
+The project holds itself to these checks:
+
+- The optimizer matches brute force on small cities, and is never worse
+  than buying everything at the nearest store on large ones.
+- The matcher recovers the hidden truth the generator started from.
+- The same seed replays identically.
+- All amounts are exact.
+- One offline script builds and tests everything.
+
+Planned sizes (targets, nothing here is measured yet):
+
+| | Small city, checked by brute force | Full city |
+| --- | --- | --- |
+| Households | 20 | 5,000 |
+| Stores | 4 to 6 | 40, in 5 to 6 chains |
+| Products | about 200 | about 1,500 |
+| Road nodes | about 30 | about 400 |
+| Weeks simulated | 2 | 12 |
+
+Speed target for the full city: one week replanned for every household in
+under 10 seconds on a laptop.
 
 ## Status
 
-The foundation is built. The services and the shopping logic are not.
+The foundation is built. The world generator, the optimizer, the receipts,
+the matcher and the analysis are not.
 
 | Piece | State |
 | --- | --- |
@@ -23,7 +66,9 @@ The foundation is built. The services and the shopping logic are not.
 | Sample recipes (`data/recipes`) | 44 recipes: at least 5 each for chicken, beef, pork, fish, egg, rice, pasta and beans |
 | HTTP server and JSON (`crates/netkit`) | Skeleton with tests |
 | App, maps service, store service | Empty placeholders |
-| Product matching, shopping optimizer, cooking timeline | Not started |
+| World generator, trip optimizer | Not started |
+| Receipt generator, matcher | Not started |
+| New-store analysis, web view | Not started |
 
 ## Running
 
@@ -139,7 +184,10 @@ The full list is in [CLAUDE.md](CLAUDE.md). In short:
 - Standard library only.
 - Integer money and quantities; no floating point.
 - Anything generated from a seed is identical for the same seed.
-- No machine learning. Matching and recommendations are rule-based.
+- No machine learning. The matcher and every recommendation are
+  rule-based.
+- The optimizer is exact. If it is too slow, the city shrinks; an
+  approximate answer is never passed off as the cheapest.
 - Recipes only from public-domain or openly licensed sources, each with
   its source, permanent link, license, author and a note of what we
   changed. No images are imported.
