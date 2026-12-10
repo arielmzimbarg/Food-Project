@@ -19,8 +19,8 @@ The foundation is built. The services and the shopping logic are not.
 | Units and conversions (`units.rs`) | Done |
 | Recipe scaling (`scaling.rs`) | Done |
 | Data format and validation (`format.rs`) | Done |
-| Sample ingredients (`data/ingredients`) | 81 ingredients |
-| Sample recipes (`data/recipes`) | See "Recipe sources and credits" |
+| Sample ingredients (`data/ingredients`) | 173 ingredients |
+| Sample recipes (`data/recipes`) | 44 recipes: at least 5 each for chicken, beef, pork, fish, egg, rice, pasta and beans |
 | HTTP server and JSON (`crates/netkit`) | Skeleton with tests |
 | App, maps service, store service | Empty placeholders |
 | Product matching, shopping optimizer, cooking timeline | Not started |
@@ -84,6 +84,7 @@ data/
   density; an onion to grams, through the mass of one piece) there is one
   rounding rule: nearest millionth of the target unit, halves away from
   zero. A single conversion is never more than half a millionth off.
+  Converting there and back again is not promised to be exact.
 
 ### Scaling
 
@@ -152,7 +153,7 @@ The full list is in [CLAUDE.md](CLAUDE.md). In short:
 
 ## Recipe sources and credits
 
-All ten sample recipes are adapted from the
+All 44 sample recipes are adapted from the
 [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents),
 whose text is available under the
 [Creative Commons Attribution-ShareAlike 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -160,18 +161,52 @@ The authors are the Wikibooks contributors; the history of each page lists
 them. Each link below goes to the exact version that was read on
 2026-12-10. No images were taken from the sources.
 
-| Recipe file | Source page (permanent link) | Authors | License |
-| --- | --- | --- | --- |
-| `adobo-chicken.txt` | [Cookbook:Adobo Chicken (Philippine)](https://en.wikibooks.org/w/index.php?title=Cookbook:Adobo_Chicken_(Philippine)&oldid=4630209) | Wikibooks contributors | CC BY-SA 4.0 |
-| `arroz-con-pollo.txt` | [Cookbook:Arroz con Pollo (Rice and Chicken)](https://en.wikibooks.org/w/index.php?title=Cookbook:Arroz_con_Pollo_(Rice_and_Chicken)&oldid=4513920) | Wikibooks contributors | CC BY-SA 4.0 |
-| `chicken-cacciatore.txt` | [Cookbook:Chicken Cacciatore](https://en.wikibooks.org/w/index.php?title=Cookbook:Chicken_Cacciatore&oldid=4540895) | Wikibooks contributors | CC BY-SA 4.0 |
-| `chicken-curry.txt` | [Cookbook:Chicken Curry](https://en.wikibooks.org/w/index.php?title=Cookbook:Chicken_Curry&oldid=4615182) | Wikibooks contributors | CC BY-SA 4.0 |
-| `coq-au-vin.txt` | [Cookbook:Coq au Vin I](https://en.wikibooks.org/w/index.php?title=Cookbook:Coq_au_Vin_I&oldid=4610547) | Wikibooks contributors | CC BY-SA 4.0 |
-| `guacamole.txt` | [Cookbook:Guacamole I](https://en.wikibooks.org/w/index.php?title=Cookbook:Guacamole_I&oldid=4636788) | Wikibooks contributors | CC BY-SA 4.0 |
-| `indian-butter-chicken.txt` | [Cookbook:Indian Butter Chicken I](https://en.wikibooks.org/w/index.php?title=Cookbook:Indian_Butter_Chicken_I&oldid=4510142) | Wikibooks contributors | CC BY-SA 4.0 |
-| `kung-pao-chicken.txt` | [Cookbook:Kung Pao Chicken](https://en.wikibooks.org/w/index.php?title=Cookbook:Kung_Pao_Chicken&oldid=4518961) | Wikibooks contributors | CC BY-SA 4.0 |
-| `ratatouille.txt` | [Cookbook:Ratatouille I](https://en.wikibooks.org/w/index.php?title=Cookbook:Ratatouille_I&oldid=4514115) | Wikibooks contributors | CC BY-SA 4.0 |
-| `spaghetti-alla-carbonara.txt` | [Cookbook:Spaghetti alla Carbonara](https://en.wikibooks.org/w/index.php?title=Cookbook:Spaghetti_alla_Carbonara&oldid=4684601) | Wikibooks contributors | CC BY-SA 4.0 |
+| Recipe file | Kind | Cuisine | Source page (permanent link) | Authors | License |
+| --- | --- | --- | --- | --- | --- |
+| `adobo-chicken.txt` | chicken | filipino | [Cookbook:Adobo Chicken (Philippine)](https://en.wikibooks.org/w/index.php?title=Cookbook:Adobo_Chicken_%28Philippine%29&oldid=4630209) | Wikibooks contributors | CC BY-SA 4.0 |
+| `arroz-con-frijoles-negros.txt` | beans | cuban | [Cookbook:Rice with Black Beans (Arroz con Frijoles Negros)](https://en.wikibooks.org/w/index.php?title=Cookbook:Rice_with_Black_Beans_%28Arroz_con_Frijoles_Negros%29&oldid=4525536) | Wikibooks contributors | CC BY-SA 4.0 |
+| `arroz-con-pollo.txt` | chicken | caribbean | [Cookbook:Arroz con Pollo (Rice and Chicken)](https://en.wikibooks.org/w/index.php?title=Cookbook:Arroz_con_Pollo_%28Rice_and_Chicken%29&oldid=4513920) | Wikibooks contributors | CC BY-SA 4.0 |
+| `asparagus-frittata.txt` | egg | italian | [Cookbook:Asparagus Frittata](https://en.wikibooks.org/w/index.php?title=Cookbook:Asparagus_Frittata&oldid=4522469) | Wikibooks contributors | CC BY-SA 4.0 |
+| `bacalhau-a-gomes-de-sa.txt` | fish | portuguese | [Cookbook:Salt Cod and Potato Casserole (Bacalhau à Gomes de Sá)](https://en.wikibooks.org/w/index.php?title=Cookbook:Salt_Cod_and_Potato_Casserole_%28Bacalhau_à_Gomes_de_Sá%29&oldid=4517424) | Wikibooks contributors | CC BY-SA 4.0 |
+| `bicol-express.txt` | pork | filipino | [Cookbook:Bicol Express](https://en.wikibooks.org/w/index.php?title=Cookbook:Bicol_Express&oldid=4511534) | Wikibooks contributors | CC BY-SA 4.0 |
+| `bobotie.txt` | beef | south-african | [Cookbook:Bobotie](https://en.wikibooks.org/w/index.php?title=Cookbook:Bobotie&oldid=4639600) | Wikibooks contributors | CC BY-SA 4.0 |
+| `bulgogi.txt` | beef | korean | [Cookbook:Bulgogi](https://en.wikibooks.org/w/index.php?title=Cookbook:Bulgogi&oldid=4610539) | Wikibooks contributors | CC BY-SA 4.0 |
+| `burmese-pork-curry.txt` | pork | burmese | [Cookbook:Burmese Pork Curry](https://en.wikibooks.org/w/index.php?title=Cookbook:Burmese_Pork_Curry&oldid=4535155) | Wikibooks contributors | CC BY-SA 4.0 |
+| `cajun-red-beans-and-rice.txt` | beans | american | [Cookbook:Cajun Red Beans and Rice](https://en.wikibooks.org/w/index.php?title=Cookbook:Cajun_Red_Beans_and_Rice&oldid=4534245) | Wikibooks contributors | CC BY-SA 4.0 |
+| `chicken-cacciatore.txt` | chicken | italian | [Cookbook:Chicken Cacciatore](https://en.wikibooks.org/w/index.php?title=Cookbook:Chicken_Cacciatore&oldid=4540895) | Wikibooks contributors | CC BY-SA 4.0 |
+| `chicken-curry.txt` | chicken | indian | [Cookbook:Chicken Curry](https://en.wikibooks.org/w/index.php?title=Cookbook:Chicken_Curry&oldid=4615182) | Wikibooks contributors | CC BY-SA 4.0 |
+| `coq-au-vin.txt` | chicken | french | [Cookbook:Coq au Vin I](https://en.wikibooks.org/w/index.php?title=Cookbook:Coq_au_Vin_I&oldid=4610547) | Wikibooks contributors | CC BY-SA 4.0 |
+| `cuban-picadillo.txt` | beef | cuban | [Cookbook:Cuban Picadillo](https://en.wikibooks.org/w/index.php?title=Cookbook:Cuban_Picadillo&oldid=4493948) | Wikibooks contributors | CC BY-SA 4.0 |
+| `ewa-agoyin.txt` | beans | nigerian | [Cookbook:Nigerian Ewa Agoyin](https://en.wikibooks.org/w/index.php?title=Cookbook:Nigerian_Ewa_Agoyin&oldid=4682734) | Wikibooks contributors | CC BY-SA 4.0 |
+| `falafel.txt` | beans | middle-eastern | [Cookbook:Falafel](https://en.wikibooks.org/w/index.php?title=Cookbook:Falafel&oldid=4515539) | Wikibooks contributors | CC BY-SA 4.0 |
+| `guacamole.txt` | vegetable | mexican | [Cookbook:Guacamole I](https://en.wikibooks.org/w/index.php?title=Cookbook:Guacamole_I&oldid=4636788) | Wikibooks contributors | CC BY-SA 4.0 |
+| `hongshao-rou.txt` | pork | chinese | [Cookbook:Hongshao Rou (Red Braised Pork Belly)](https://en.wikibooks.org/w/index.php?title=Cookbook:Hongshao_Rou_%28Red_Braised_Pork_Belly%29&oldid=4512050) | Wikibooks contributors | CC BY-SA 4.0 |
+| `huevos-rancheros.txt` | egg | mexican | [Cookbook:Huevos Rancheros](https://en.wikibooks.org/w/index.php?title=Cookbook:Huevos_Rancheros&oldid=4511733) | Wikibooks contributors | CC BY-SA 4.0 |
+| `indian-butter-chicken.txt` | chicken | indian | [Cookbook:Indian Butter Chicken I](https://en.wikibooks.org/w/index.php?title=Cookbook:Indian_Butter_Chicken_I&oldid=4510142) | Wikibooks contributors | CC BY-SA 4.0 |
+| `kashmiri-pulao.txt` | rice | indian | [Cookbook:Kashmiri Pulao](https://en.wikibooks.org/w/index.php?title=Cookbook:Kashmiri_Pulao&oldid=4522413) | Wikibooks contributors | CC BY-SA 4.0 |
+| `khao-pad.txt` | rice | thai | [Cookbook:Khao Pad (Thai Fried Rice)](https://en.wikibooks.org/w/index.php?title=Cookbook:Khao_Pad_%28Thai_Fried_Rice%29&oldid=4512943) | Wikibooks contributors | CC BY-SA 4.0 |
+| `kung-pao-chicken.txt` | chicken | chinese | [Cookbook:Kung Pao Chicken](https://en.wikibooks.org/w/index.php?title=Cookbook:Kung_Pao_Chicken&oldid=4518961) | Wikibooks contributors | CC BY-SA 4.0 |
+| `macaroni-and-cheese.txt` | pasta | american | [Cookbook:Macaroni and Cheese I](https://en.wikibooks.org/w/index.php?title=Cookbook:Macaroni_and_Cheese_I&oldid=4600879) | Wikibooks contributors | CC BY-SA 4.0 |
+| `menemen.txt` | egg | turkish | [Cookbook:Menemen (Eggs with Onion, Green Pepper, and Tomato)](https://en.wikibooks.org/w/index.php?title=Cookbook:Menemen_%28Eggs_with_Onion,_Green_Pepper,_and_Tomato%29&oldid=4524815) | Wikibooks contributors | CC BY-SA 4.0 |
+| `mexican-rice.txt` | rice | mexican | [Cookbook:Mexican Rice I](https://en.wikibooks.org/w/index.php?title=Cookbook:Mexican_Rice_I&oldid=4493781) | Wikibooks contributors | CC BY-SA 4.0 |
+| `moqueca-de-peixe.txt` | fish | brazilian | [Cookbook:Moqueca de Peixe (Brazilian Seafood Stew)](https://en.wikibooks.org/w/index.php?title=Cookbook:Moqueca_de_Peixe_%28Brazilian_Seafood_Stew%29&oldid=4518657) | Wikibooks contributors | CC BY-SA 4.0 |
+| `naporitan.txt` | pasta | japanese | [Cookbook:Spaghetti with Meat Sauce (Naporitan)](https://en.wikibooks.org/w/index.php?title=Cookbook:Spaghetti_with_Meat_Sauce_%28Naporitan%29&oldid=4516488) | Wikibooks contributors | CC BY-SA 4.0 |
+| `pad-thai.txt` | pasta | thai | [Cookbook:Pad Thai](https://en.wikibooks.org/w/index.php?title=Cookbook:Pad_Thai&oldid=4581549) | Wikibooks contributors | CC BY-SA 4.0 |
+| `paksiw-na-bangus.txt` | fish | filipino | [Cookbook:Paksiw na Bangus (Milkfish Stewed in Vinegar)](https://en.wikibooks.org/w/index.php?title=Cookbook:Paksiw_na_Bangus_%28Milkfish_Stewed_in_Vinegar%29&oldid=4494452) | Wikibooks contributors | CC BY-SA 4.0 |
+| `pasta-e-fagioli.txt` | beans | italian | [Cookbook:Pasta and Bean Soup (Pasta e Fagioli)](https://en.wikibooks.org/w/index.php?title=Cookbook:Pasta_and_Bean_Soup_%28Pasta_e_Fagioli%29&oldid=4525005) | Wikibooks contributors | CC BY-SA 4.0 |
+| `pastitsio.txt` | pasta | greek | [Cookbook:Pasta Casserole (Pastitsio)](https://en.wikibooks.org/w/index.php?title=Cookbook:Pasta_Casserole_%28Pastitsio%29&oldid=4534929) | Wikibooks contributors | CC BY-SA 4.0 |
+| `pernil-asado.txt` | pork | puerto-rican | [Cookbook:Roasted Pork Shoulder (Pernil Asado)](https://en.wikibooks.org/w/index.php?title=Cookbook:Roasted_Pork_Shoulder_%28Pernil_Asado%29&oldid=4505979) | Wikibooks contributors | CC BY-SA 4.0 |
+| `ratatouille.txt` | vegetable | french | [Cookbook:Ratatouille I](https://en.wikibooks.org/w/index.php?title=Cookbook:Ratatouille_I&oldid=4514115) | Wikibooks contributors | CC BY-SA 4.0 |
+| `rendang.txt` | beef | indonesian | [Cookbook:Rendang (Indonesian Beef and Coconut Stew)](https://en.wikibooks.org/w/index.php?title=Cookbook:Rendang_%28Indonesian_Beef_and_Coconut_Stew%29&oldid=4541096) | Wikibooks contributors | CC BY-SA 4.0 |
+| `risotto-alla-milanese.txt` | rice | italian | [Cookbook:Risotto alla Milanese](https://en.wikibooks.org/w/index.php?title=Cookbook:Risotto_alla_Milanese&oldid=4517968) | Wikibooks contributors | CC BY-SA 4.0 |
+| `schweinsbraten.txt` | pork | austrian | [Cookbook:Roasted Pork with Potatoes and Onions (Schweinsbraten)](https://en.wikibooks.org/w/index.php?title=Cookbook:Roasted_Pork_with_Potatoes_and_Onions_%28Schweinsbraten%29&oldid=4508129) | Wikibooks contributors | CC BY-SA 4.0 |
+| `shakshuka.txt` | egg | north-african | [Cookbook:Shakshuka](https://en.wikibooks.org/w/index.php?title=Cookbook:Shakshuka&oldid=4634493) | Wikibooks contributors | CC BY-SA 4.0 |
+| `spaghetti-alla-carbonara.txt` | pasta | italian | [Cookbook:Spaghetti alla Carbonara](https://en.wikibooks.org/w/index.php?title=Cookbook:Spaghetti_alla_Carbonara&oldid=4684601) | Wikibooks contributors | CC BY-SA 4.0 |
+| `texas-chili.txt` | beef | american | [Cookbook:Original Texas-Style Chili](https://en.wikibooks.org/w/index.php?title=Cookbook:Original_Texas-Style_Chili&oldid=4518786) | Wikibooks contributors | CC BY-SA 4.0 |
+| `tod-mun.txt` | fish | thai | [Cookbook:Tod Mun (Thai Fish Cakes)](https://en.wikibooks.org/w/index.php?title=Cookbook:Tod_Mun_%28Thai_Fish_Cakes%29&oldid=4535142) | Wikibooks contributors | CC BY-SA 4.0 |
+| `tortilla-de-patatas.txt` | egg | spanish | [Cookbook:Tortilla de Patatas](https://en.wikibooks.org/w/index.php?title=Cookbook:Tortilla_de_Patatas&oldid=4517810) | Wikibooks contributors | CC BY-SA 4.0 |
+| `white-fish-ceviche.txt` | fish | peruvian | [Cookbook:White Fish Ceviche (Cebiche de Pescado)](https://en.wikibooks.org/w/index.php?title=Cookbook:White_Fish_Ceviche_%28Cebiche_de_Pescado%29&oldid=4509863) | Wikibooks contributors | CC BY-SA 4.0 |
+| `yeung-chow-fried-rice.txt` | rice | chinese | [Cookbook:Yeung Chow Fried Rice](https://en.wikibooks.org/w/index.php?title=Cookbook:Yeung_Chow_Fried_Rice&oldid=4525780) | Wikibooks contributors | CC BY-SA 4.0 |
 
 What we changed is recorded in each file on its `source-changes:` line:
 in general, amounts were converted to metric, single values were chosen
