@@ -24,6 +24,10 @@ A meal planning and shopping tool. These rules apply to every change.
 - The README credits every source.
 - List sources and licenses for the user to check **before** committing
   new recipes.
+- Every recipe has a `kind` (chicken, beef, pork, fish, egg, rice, pasta,
+  beans, vegetable). Each kind except vegetable must have at least 5
+  dishes, preferably from different regions; a test enforces 5 dishes
+  and 4 cuisines per kind.
 
 ## Made-up world
 
