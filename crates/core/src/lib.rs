@@ -10,4 +10,5 @@
 
 pub mod format;
 pub mod model;
+pub mod scaling;
 pub mod units;
