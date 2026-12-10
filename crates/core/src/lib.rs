@@ -8,5 +8,6 @@
 //!
 //! All quantity math is integer math. There is no floating point.
 
+pub mod format;
 pub mod model;
 pub mod units;
