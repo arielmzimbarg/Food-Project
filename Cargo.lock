@@ -7,6 +7,10 @@ name = "food-app"
 version = "0.1.0"
 
 [[package]]
+name = "food-core"
+version = "0.1.0"
+
+[[package]]
 name = "food-maps-service"
 version = "0.1.0"
 
