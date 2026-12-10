@@ -1,6 +1,7 @@
 [workspace]
 resolver = "2"
 members = [
+    "crates/netkit",
     "crates/app",
     "crates/maps-service",
     "crates/store-service",

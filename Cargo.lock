@@ -11,5 +11,9 @@ name = "food-maps-service"
 version = "0.1.0"
 
 [[package]]
+name = "food-netkit"
+version = "0.1.0"
+
+[[package]]
 name = "food-store-service"
 version = "0.1.0"
