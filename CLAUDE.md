@@ -7,8 +7,9 @@ A meal planning and shopping tool. These rules apply to every change.
 - Rust, cargo workspace, **standard library only**. No third-party crates:
   the target machine may not have them. `Cargo.lock` must list only
   workspace crates.
-- `./run.sh` builds everything, runs all tests and prints a summary. It
-  must work offline with only Rust installed.
+- `./run.sh` builds everything, runs all tests, checks that planted bugs
+  are caught, and prints a summary. It must work offline with only Rust
+  installed. `./run.sh --quick` skips the planted-bug check.
 - git: one commit per piece of work.
 
 ## Recipes and licensing
@@ -38,10 +39,30 @@ A meal planning and shopping tool. These rules apply to every change.
 
 - Money is integer centavos.
 - Quantities use exact integer math in a fixed base unit (grams,
-  milliliters, units). No floating point (`f32`/`f64`) anywhere in
-  quantity or money code.
+  milliliters, units), stored as integer millionths of that unit. No
+  floating point (`f32`/`f64`) anywhere in quantity or money code.
+- An amount is stored in the unit the recipe uses and converted only
+  when needed.
+- Round trips are exact only within the same kind of unit (mass to mass,
+  volume to volume). Conversions through density or the mass of one piece
+  use the one rounding rule in `crates/core/src/units.rs`: nearest
+  millionth, halves away from zero. Do not add a second rounding rule.
 - Conversions that cannot be exact must fail or round explicitly, never
   silently.
+- Scaling: `linear`, `fixed`, or `reduced` with a factor per ingredient
+  line (default 1/2). Kitchen rounding steps are the table in
+  `crates/core/src/scaling.rs`; a change there needs matching
+  hand-calculated cases in `crates/core/tests/scaling_cases.txt`.
+
+## Data files
+
+- Ingredients and recipes use the line-based text format in
+  `crates/core/src/format.rs`. Services use JSON.
+- Every sample file must load, validate and write back identically.
+- Every recipe records a permanent link to the exact page version that
+  was read. No images are imported from sources.
+- A change to conversion or scaling logic should come with a planted bug
+  in `planted-bugs.sh` that the tests catch.
 
 ## Determinism
 
