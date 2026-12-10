@@ -1,0 +1,4 @@
+# Store text with LF line endings everywhere, so run.sh works on a fresh
+# checkout on any system, including Windows.
+* text=auto eol=lf
+*.sh text eol=lf
