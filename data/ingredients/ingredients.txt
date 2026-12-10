@@ -1,0 +1,622 @@
+ingredient chicken-breast
+name: Chicken breast, boneless and skinless
+category: poultry
+base: mass
+units: g kg
+yield: 100%
+
+ingredient chicken-thigh
+name: Chicken thigh, boneless and skinless
+category: poultry
+base: mass
+units: g kg
+yield: 100%
+
+ingredient chicken-pieces
+name: Chicken pieces, bone in
+category: poultry
+base: mass
+units: g kg
+yield: 70%
+
+ingredient pancetta
+name: Pancetta
+category: meat
+base: mass
+units: g kg
+yield: 100%
+
+ingredient egg
+name: Egg
+category: egg
+base: count
+units: each
+unit-mass: 50
+yield: 88%
+
+ingredient butter
+name: Butter
+category: dairy
+base: mass
+units: g kg tbsp tsp
+density: 0.95
+yield: 100%
+
+ingredient cream
+name: Cream
+category: dairy
+base: volume
+units: ml l tbsp g
+density: 1.01
+yield: 100%
+
+ingredient yogurt
+name: Plain yogurt
+category: dairy
+base: volume
+units: ml l cup tbsp
+density: 1.03
+yield: 100%
+
+ingredient coconut-yogurt
+name: Coconut yogurt
+category: other
+base: volume
+units: ml l
+yield: 100%
+
+ingredient parmesan
+name: Parmesan cheese
+category: dairy
+base: mass
+units: g kg ml tbsp cup
+density: 0.4
+yield: 100%
+
+ingredient pecorino-romano
+name: Pecorino Romano cheese
+category: dairy
+base: mass
+units: g kg ml tbsp cup
+density: 0.4
+yield: 100%
+
+ingredient onion
+name: Onion
+category: vegetable
+base: mass
+units: g kg each ml
+density: 0.6
+unit-mass: 150
+yield: 90%
+
+ingredient green-onion
+name: Green onion
+category: vegetable
+base: count
+units: each
+unit-mass: 15
+yield: 85%
+
+ingredient garlic
+name: Garlic
+category: vegetable
+base: mass
+units: g each tsp tbsp
+density: 0.9
+unit-mass: 5
+yield: 87%
+
+ingredient ginger
+name: Fresh ginger
+category: vegetable
+base: mass
+units: g tsp tbsp
+density: 0.95
+yield: 85%
+
+ingredient carrot
+name: Carrot
+category: vegetable
+base: mass
+units: g kg each
+unit-mass: 70
+yield: 85%
+
+ingredient celery
+name: Celery stalk
+category: vegetable
+base: mass
+units: g each
+unit-mass: 45
+yield: 90%
+
+ingredient bell-pepper
+name: Bell pepper
+category: vegetable
+base: mass
+units: g kg each
+unit-mass: 160
+yield: 82%
+
+ingredient tomato
+name: Tomato
+category: vegetable
+base: mass
+units: g kg each
+unit-mass: 120
+yield: 95%
+
+ingredient potato
+name: Potato
+category: vegetable
+base: mass
+units: g kg each
+unit-mass: 170
+yield: 85%
+
+ingredient mushroom
+name: Mushroom
+category: vegetable
+base: mass
+units: g kg
+yield: 95%
+
+ingredient eggplant
+name: Eggplant
+category: vegetable
+base: mass
+units: g kg each
+unit-mass: 450
+yield: 85%
+
+ingredient zucchini
+name: Zucchini
+category: vegetable
+base: mass
+units: g kg each
+unit-mass: 200
+yield: 95%
+
+ingredient avocado
+name: Avocado
+category: fruit
+base: mass
+units: g each
+unit-mass: 200
+yield: 70%
+
+ingredient lemon
+name: Lemon
+category: fruit
+base: count
+units: each
+unit-mass: 100
+yield: 40%
+
+ingredient lime
+name: Lime
+category: fruit
+base: count
+units: each
+unit-mass: 65
+yield: 40%
+
+ingredient jalapeno
+name: Jalapeño pepper
+category: vegetable
+base: count
+units: each
+unit-mass: 15
+yield: 90%
+
+ingredient dried-chili
+name: Dried red chili, small
+category: spice
+base: count
+units: each
+unit-mass: 1
+yield: 100%
+
+ingredient cilantro
+name: Fresh cilantro (coriander leaves)
+category: herb
+base: mass
+units: g tbsp
+density: 0.067
+yield: 80%
+
+ingredient basil
+name: Fresh basil
+category: herb
+base: mass
+units: g tsp tbsp
+density: 0.1
+yield: 80%
+
+ingredient thyme
+name: Thyme
+category: herb
+base: mass
+units: g tsp
+density: 0.3
+yield: 100%
+
+ingredient bay-leaf
+name: Bay leaf
+category: herb
+base: count
+units: each
+unit-mass: 0.2
+yield: 100%
+
+ingredient dried-oregano
+name: Dried oregano
+category: herb
+base: mass
+units: g tsp tbsp
+density: 0.2
+yield: 100%
+
+ingredient dried-basil
+name: Dried basil
+category: herb
+base: mass
+units: g tsp tbsp
+density: 0.15
+yield: 100%
+
+ingredient dried-mint
+name: Dried mint
+category: herb
+base: mass
+units: g tsp tbsp
+density: 0.1
+yield: 100%
+
+ingredient herbes-de-provence
+name: Herbes de Provence
+category: herb
+base: mass
+units: g tsp tbsp
+density: 0.2
+yield: 100%
+
+ingredient fenugreek-leaves
+name: Dried fenugreek leaves
+category: herb
+base: mass
+units: g tsp tbsp
+density: 0.1
+yield: 100%
+
+ingredient salt
+name: Salt
+category: spice
+base: mass
+units: g kg tsp tbsp
+density: 1.2
+yield: 100%
+
+ingredient black-pepper
+name: Ground black pepper
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.46
+yield: 100%
+
+ingredient black-peppercorns
+name: Black peppercorns
+category: spice
+base: mass
+units: g tsp
+density: 0.55
+yield: 100%
+
+ingredient chili-flakes
+name: Crushed red pepper flakes
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.36
+yield: 100%
+
+ingredient chili-powder
+name: Chili powder
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.54
+yield: 100%
+
+ingredient paprika
+name: Sweet paprika
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.46
+yield: 100%
+
+ingredient turmeric
+name: Ground turmeric
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.6
+yield: 100%
+
+ingredient ground-coriander
+name: Ground coriander
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.36
+yield: 100%
+
+ingredient ground-cumin
+name: Ground cumin
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.42
+yield: 100%
+
+ingredient cumin-seeds
+name: Cumin seeds
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.4
+yield: 100%
+
+ingredient fennel-seeds
+name: Fennel seeds
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.4
+yield: 100%
+
+ingredient mustard-seeds
+name: Mustard seeds
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.66
+yield: 100%
+
+ingredient ground-cinnamon
+name: Ground cinnamon
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.52
+yield: 100%
+
+ingredient garam-masala
+name: Garam masala
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.4
+yield: 100%
+
+ingredient curry-powder
+name: Curry powder
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.42
+yield: 100%
+
+ingredient tandoori-masala
+name: Tandoori masala powder
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.45
+yield: 100%
+
+ingredient garlic-powder
+name: Garlic powder
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.56
+yield: 100%
+
+ingredient saffron
+name: Saffron thread
+category: spice
+base: count
+units: each
+yield: 100%
+
+ingredient sugar
+name: Granulated sugar
+category: baking
+base: mass
+units: g kg tsp tbsp cup
+density: 0.85
+yield: 100%
+
+ingredient flour
+name: Wheat flour
+category: baking
+base: mass
+units: g kg tsp tbsp cup
+density: 0.53
+yield: 100%
+
+ingredient cornstarch
+name: Cornstarch
+category: baking
+base: mass
+units: g tsp tbsp
+density: 0.54
+yield: 100%
+
+ingredient rice
+name: White rice
+category: grain
+base: mass
+units: g kg cup
+density: 0.77
+yield: 100%
+
+ingredient spaghetti
+name: Spaghetti
+category: grain
+base: mass
+units: g kg
+yield: 100%
+
+ingredient peanuts
+name: Shelled peanuts
+category: nut
+base: mass
+units: g kg cup
+density: 0.61
+yield: 100%
+
+ingredient olive-oil
+name: Olive oil
+category: oil
+base: volume
+units: ml l tsp tbsp cup
+yield: 100%
+
+ingredient vegetable-oil
+name: Vegetable oil
+category: oil
+base: volume
+units: ml l tsp tbsp cup
+yield: 100%
+
+ingredient sesame-oil
+name: Sesame oil
+category: oil
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient coconut-oil
+name: Coconut oil
+category: oil
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient soy-sauce
+name: Soy sauce
+category: condiment
+base: volume
+units: ml l tsp tbsp
+yield: 100%
+
+ingredient oyster-sauce
+name: Oyster sauce
+category: condiment
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient hoisin-sauce
+name: Hoisin sauce
+category: condiment
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient rice-vinegar
+name: Rice vinegar
+category: condiment
+base: volume
+units: ml l tsp tbsp
+yield: 100%
+
+ingredient coconut-vinegar
+name: Coconut vinegar
+category: condiment
+base: volume
+units: ml l tsp tbsp
+yield: 100%
+
+ingredient rice-wine
+name: Rice wine
+category: liquid
+base: volume
+units: ml l tsp tbsp
+yield: 100%
+
+ingredient red-wine
+name: Red wine
+category: liquid
+base: volume
+units: ml l cup
+yield: 100%
+
+ingredient white-wine
+name: White wine
+category: liquid
+base: volume
+units: ml l cup
+yield: 100%
+
+ingredient chicken-stock
+name: Chicken stock
+category: liquid
+base: volume
+units: ml l cup tbsp
+yield: 100%
+
+ingredient tomato-paste
+name: Tomato paste
+category: condiment
+base: mass
+units: g kg tbsp
+density: 1.1
+yield: 100%
+
+ingredient canned-tomato
+name: Canned tomatoes
+category: vegetable
+base: mass
+units: g kg
+yield: 100%
+
+ingredient canned-mushroom
+name: Canned mushroom pieces
+category: vegetable
+base: mass
+units: g
+yield: 100%
+
+ingredient canned-peas
+name: Canned peas
+category: vegetable
+base: mass
+units: g
+yield: 100%
+
+ingredient bamboo-shoots
+name: Canned bamboo shoots
+category: vegetable
+base: mass
+units: g
+yield: 100%
+
+ingredient pico-de-gallo
+name: Pico de gallo
+category: condiment
+base: volume
+units: ml tbsp cup
+yield: 100%
+
+ingredient gravy-browner
+name: Liquid gravy browner
+category: condiment
+base: volume
+units: ml tsp
+yield: 100%
