@@ -87,11 +87,12 @@ fn exact_ratio(from: Dimension, to: Dimension, ing: &Ingredient) -> (i128, i128)
 }
 
 #[test]
-fn density_and_piece_conversions_stay_within_one_millionth() {
+fn density_and_piece_conversions_stay_below_one_millionth_per_conversion() {
     let ingredients = load();
     let mut conversions = 0;
     let mut exact = 0;
     let mut worst_round_trip = 0i64;
+    let mut worst_density_round_trip = 0i64;
     for ing in &ingredients {
         for &unit in &ing.allowed_units {
             if unit.dimension() == ing.base {
@@ -118,22 +119,35 @@ fn density_and_piece_conversions_stay_within_one_millionth() {
                     exact += 1;
                 }
 
-                // There and back: never more than one millionth of the
-                // unit away from where it started.
+                // There and back. The first rounding (at most half a
+                // millionth of the target unit) is multiplied by the
+                // conversion factor on the way back, so the drift, in
+                // millionths of the starting unit, can be up to half the
+                // factor (`den / num`, per unit size) plus one. For
+                // density conversions that is about one millionth; for a
+                // 15 g piece counted in grams it is about eight.
                 let back: BaseQty = convert_dimension(got, unit.dimension(), ing).unwrap();
                 let back = from_base_rounded(back, unit).unwrap();
                 let drift = (back.amount.0 - amount).abs();
+                let per_unit = unit.base_per_unit() as i128;
+                assert!(
+                    2 * num * per_unit * drift as i128 <= den + 2 * num * per_unit,
+                    "{} {} of {}: drift {drift}",
+                    amount,
+                    unit.symbol(),
+                    ing.id.0
+                );
+                if unit.dimension() == Dimension::Volume && ing.base == Dimension::Mass {
+                    worst_density_round_trip = worst_density_round_trip.max(drift);
+                }
                 worst_round_trip = worst_round_trip.max(drift);
-                assert!(drift <= 1, "{} {} of {}: drift {drift}", amount, unit.symbol(), ing.id.0);
                 conversions += 1;
             }
         }
     }
     assert!(conversions > 0);
     println!(
-        "cross-kind conversions checked: {conversions}; exact: {exact}; \
-         max single-conversion error: half a millionth; \
-         max there-and-back drift: {worst_round_trip} millionth(s)"
+        "cross-kind conversions checked: {conversions}; exact: {exact}; max single-conversion error: half a millionth; max there-and-back drift: {worst_density_round_trip} millionth(s) for volume to mass, {worst_round_trip} overall"
     );
 }
 
