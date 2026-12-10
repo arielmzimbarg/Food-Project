@@ -1,7 +1,12 @@
-//! Core of the meal planning tool: the data model, and later units,
-//! scaling and data formats.
+//! Core of the meal planning tool.
 //!
-//! Only the data model exists so far. It is types with no behavior, to be
-//! reviewed before any logic is written on top of it.
+//! - [`model`]: the data model, types only.
+//! - [`units`]: units and exact conversions.
+//! - [`scaling`]: scaling a recipe to a number of people.
+//! - [`format`]: the text format for ingredient and recipe files, with
+//!   validation errors that give the file and line.
+//!
+//! All quantity math is integer math. There is no floating point.
 
 pub mod model;
+pub mod units;
