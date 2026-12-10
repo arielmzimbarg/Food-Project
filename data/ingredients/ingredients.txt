@@ -94,7 +94,7 @@ ingredient green-onion
 name: Green onion
 category: vegetable
 base: count
-units: each
+units: each g
 unit-mass: 15
 yield: 85%
 
@@ -159,7 +159,8 @@ ingredient mushroom
 name: Mushroom
 category: vegetable
 base: mass
-units: g kg
+units: g kg each
+unit-mass: 20
 yield: 95%
 
 ingredient eggplant
@@ -238,7 +239,7 @@ ingredient thyme
 name: Thyme
 category: herb
 base: mass
-units: g tsp
+units: g tsp tbsp
 density: 0.3
 yield: 100%
 
@@ -430,7 +431,9 @@ ingredient saffron
 name: Saffron thread
 category: spice
 base: count
-units: each
+units: each tsp
+density: 0.14
+unit-mass: 0.002
 yield: 100%
 
 ingredient sugar
@@ -561,7 +564,7 @@ ingredient white-wine
 name: White wine
 category: liquid
 base: volume
-units: ml l cup
+units: ml l cup tbsp
 yield: 100%
 
 ingredient chicken-stock
@@ -619,4 +622,694 @@ name: Liquid gravy browner
 category: condiment
 base: volume
 units: ml tsp
+yield: 100%
+
+ingredient beef-steak
+name: Beef steak for grilling
+category: meat
+base: mass
+units: g kg
+yield: 100%
+
+ingredient stewing-beef
+name: Stewing beef
+category: meat
+base: mass
+units: g kg
+yield: 100%
+
+ingredient ground-beef
+name: Ground beef
+category: meat
+base: mass
+units: g kg
+yield: 100%
+
+ingredient beef-suet
+name: Beef kidney suet
+category: meat
+base: mass
+units: g
+yield: 100%
+
+ingredient pork-belly
+name: Pork belly
+category: meat
+base: mass
+units: g kg
+yield: 100%
+
+ingredient pork-shoulder
+name: Pork shoulder
+category: meat
+base: mass
+units: g kg
+yield: 85%
+
+ingredient ham-hock
+name: Ham hock
+category: meat
+base: mass
+units: g kg
+yield: 50%
+
+ingredient bacon
+name: Bacon
+category: meat
+base: mass
+units: g
+yield: 100%
+
+ingredient char-siu
+name: Char siu (barbecued pork)
+category: meat
+base: mass
+units: g
+yield: 100%
+
+ingredient sausage
+name: Sausage
+category: meat
+base: mass
+units: g
+yield: 100%
+
+ingredient white-fish
+name: White fish fillet
+category: fish
+base: mass
+units: g kg
+yield: 100%
+
+ingredient milkfish
+name: Whole milkfish
+category: fish
+base: mass
+units: g kg
+yield: 60%
+
+ingredient salt-cod
+name: Salt cod
+category: fish
+base: mass
+units: g kg
+yield: 85%
+
+ingredient shrimp
+name: Shrimp
+category: fish
+base: mass
+units: g kg
+yield: 100%
+
+ingredient milk
+name: Milk
+category: dairy
+base: volume
+units: ml l cup tbsp tsp
+yield: 100%
+
+ingredient ghee
+name: Ghee
+category: dairy
+base: mass
+units: g tbsp
+density: 0.9
+yield: 100%
+
+ingredient feta
+name: Feta cheese
+category: dairy
+base: mass
+units: g
+yield: 100%
+
+ingredient cheddar
+name: Cheddar cheese
+category: dairy
+base: mass
+units: g
+yield: 100%
+
+ingredient shallot
+name: Shallot
+category: vegetable
+base: mass
+units: g each
+unit-mass: 30
+yield: 88%
+
+ingredient galangal
+name: Galangal
+category: vegetable
+base: mass
+units: g tbsp
+density: 0.9
+yield: 85%
+
+ingredient fresh-turmeric
+name: Fresh turmeric root
+category: vegetable
+base: mass
+units: g
+yield: 85%
+
+ingredient red-chili
+name: Fresh red chili
+category: vegetable
+base: mass
+units: g each tbsp
+density: 0.6
+unit-mass: 15
+yield: 90%
+
+ingredient green-chili
+name: Green chili
+category: vegetable
+base: count
+units: each
+unit-mass: 20
+yield: 90%
+
+ingredient birds-eye-chili
+name: Bird's eye chili
+category: vegetable
+base: count
+units: each
+unit-mass: 2
+yield: 95%
+
+ingredient habanero
+name: Habanero or rocoto pepper
+category: vegetable
+base: count
+units: each
+unit-mass: 12
+yield: 90%
+
+ingredient aji-limo
+name: Ají limo pepper
+category: vegetable
+base: count
+units: each
+unit-mass: 10
+yield: 90%
+
+ingredient dried-chile-pod
+name: Dried chile pod, large
+category: spice
+base: count
+units: each
+unit-mass: 15
+yield: 100%
+
+ingredient lemongrass
+name: Lemongrass stalk
+category: herb
+base: count
+units: each
+unit-mass: 30
+yield: 50%
+
+ingredient lime-leaf
+name: Kaffir lime leaf
+category: herb
+base: count
+units: each
+unit-mass: 0.5
+yield: 100%
+
+ingredient parsley
+name: Fresh parsley
+category: herb
+base: mass
+units: g tbsp
+density: 0.25
+yield: 80%
+
+ingredient green-beans
+name: Green beans
+category: vegetable
+base: mass
+units: g kg
+yield: 92%
+
+ingredient bitter-melon
+name: Bitter melon
+category: vegetable
+base: mass
+units: g each
+unit-mass: 250
+yield: 80%
+
+ingredient asparagus
+name: Asparagus
+category: vegetable
+base: mass
+units: g kg
+yield: 60%
+
+ingredient bean-sprouts
+name: Bean sprouts
+category: vegetable
+base: mass
+units: g
+yield: 100%
+
+ingredient peas
+name: Green peas
+category: vegetable
+base: mass
+units: g
+yield: 100%
+
+ingredient lettuce
+name: Lettuce leaf
+category: vegetable
+base: count
+units: each
+unit-mass: 15
+yield: 100%
+
+ingredient corn-cob
+name: Corn on the cob
+category: vegetable
+base: count
+units: each
+unit-mass: 250
+yield: 55%
+
+ingredient sweet-potato
+name: Sweet potato
+category: vegetable
+base: mass
+units: g each
+unit-mass: 200
+yield: 85%
+
+ingredient black-olive
+name: Black olive, pitted
+category: vegetable
+base: count
+units: each
+unit-mass: 4
+yield: 100%
+
+ingredient green-olives
+name: Pimento-stuffed green olives
+category: vegetable
+base: mass
+units: g
+yield: 100%
+
+ingredient raisins
+name: Raisins
+category: fruit
+base: mass
+units: g tbsp cup
+density: 0.62
+yield: 100%
+
+ingredient dried-dates
+name: Dried dates
+category: fruit
+base: mass
+units: g
+yield: 90%
+
+ingredient cashews
+name: Cashew nuts
+category: nut
+base: mass
+units: g
+yield: 100%
+
+ingredient pistachios
+name: Pistachio nuts, shelled
+category: nut
+base: mass
+units: g
+yield: 100%
+
+ingredient almonds
+name: Almonds
+category: nut
+base: mass
+units: g
+yield: 100%
+
+ingredient candlenut
+name: Candlenut
+category: nut
+base: count
+units: each
+unit-mass: 3
+yield: 100%
+
+ingredient nutmeg
+name: Whole nutmeg
+category: spice
+base: count
+units: each
+unit-mass: 5
+yield: 100%
+
+ingredient star-anise
+name: Star anise pod
+category: spice
+base: count
+units: each
+unit-mass: 1
+yield: 100%
+
+ingredient cloves
+name: Whole clove
+category: spice
+base: count
+units: each
+unit-mass: 0.1
+yield: 100%
+
+ingredient green-cardamom
+name: Green cardamom pod
+category: spice
+base: count
+units: each
+unit-mass: 0.2
+yield: 100%
+
+ingredient caraway-seeds
+name: Caraway seeds
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.45
+yield: 100%
+
+ingredient cayenne
+name: Cayenne pepper
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.45
+yield: 100%
+
+ingredient smoked-paprika
+name: Smoked paprika
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.46
+yield: 100%
+
+ingredient cajun-seasoning
+name: Cajun seasoning blend
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.5
+yield: 100%
+
+ingredient beef-stock-powder
+name: Beef stock powder
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.6
+yield: 100%
+
+ingredient stock-cube
+name: Stock cube
+category: spice
+base: count
+units: each
+unit-mass: 10
+yield: 100%
+
+ingredient ground-crayfish
+name: Ground crayfish
+category: spice
+base: mass
+units: g tsp tbsp
+density: 0.4
+yield: 100%
+
+ingredient locust-beans
+name: Fermented locust beans
+category: condiment
+base: mass
+units: g tsp tbsp
+density: 0.8
+yield: 100%
+
+ingredient palm-sugar
+name: Palm sugar
+category: baking
+base: mass
+units: g tbsp ml
+density: 0.9
+yield: 100%
+
+ingredient brown-sugar
+name: Brown sugar
+category: baking
+base: mass
+units: g tsp tbsp
+density: 0.9
+yield: 100%
+
+ingredient masa-harina
+name: Masa harina
+category: baking
+base: mass
+units: g tbsp cup
+density: 0.5
+yield: 100%
+
+ingredient baking-powder
+name: Baking powder
+category: baking
+base: mass
+units: g tsp
+density: 0.9
+yield: 100%
+
+ingredient breadcrumbs
+name: Breadcrumbs
+category: baking
+base: mass
+units: g tbsp cup
+density: 0.45
+yield: 100%
+
+ingredient bread
+name: Bread slice
+category: grain
+base: mass
+units: g each
+unit-mass: 30
+yield: 100%
+
+ingredient corn-tortilla
+name: Corn tortilla
+category: grain
+base: count
+units: each
+unit-mass: 25
+yield: 100%
+
+ingredient risotto-rice
+name: Risotto rice
+category: grain
+base: mass
+units: g kg cup
+density: 0.85
+yield: 100%
+
+ingredient cooked-rice
+name: Cooked rice
+category: grain
+base: mass
+units: g kg cup
+density: 0.67
+yield: 100%
+
+ingredient rice-noodles
+name: Rice noodles
+category: grain
+base: mass
+units: g kg
+yield: 100%
+
+ingredient macaroni
+name: Macaroni
+category: grain
+base: mass
+units: g kg
+yield: 100%
+
+ingredient black-beans
+name: Dried black beans
+category: legume
+base: mass
+units: g kg
+yield: 100%
+
+ingredient red-beans
+name: Dried red beans
+category: legume
+base: mass
+units: g kg
+yield: 100%
+
+ingredient white-beans
+name: Dried white beans
+category: legume
+base: mass
+units: g kg
+yield: 100%
+
+ingredient brown-beans
+name: Dried brown beans
+category: legume
+base: mass
+units: g kg cup
+density: 0.8
+yield: 100%
+
+ingredient chickpeas
+name: Dried chickpeas
+category: legume
+base: mass
+units: g kg cup
+density: 0.8
+yield: 100%
+
+ingredient coconut-milk
+name: Coconut milk
+category: liquid
+base: volume
+units: ml l cup
+yield: 100%
+
+ingredient lager-beer
+name: Lager beer
+category: liquid
+base: volume
+units: ml l
+yield: 100%
+
+ingredient palm-oil
+name: Palm oil
+category: oil
+base: volume
+units: ml l tbsp cup
+yield: 100%
+
+ingredient dark-soy-sauce
+name: Dark soy sauce
+category: condiment
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient fish-sauce
+name: Fish sauce
+category: condiment
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient mirin
+name: Mirin
+category: condiment
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient hot-sauce
+name: Hot pepper sauce
+category: condiment
+base: volume
+units: ml tsp tbsp
+yield: 100%
+
+ingredient tomato-sauce
+name: Tomato sauce
+category: condiment
+base: mass
+units: g kg
+yield: 100%
+
+ingredient ketchup
+name: Ketchup
+category: condiment
+base: volume
+units: ml tbsp cup
+yield: 100%
+
+ingredient fruit-chutney
+name: Fruit chutney
+category: condiment
+base: volume
+units: ml tbsp
+yield: 100%
+
+ingredient shrimp-paste
+name: Shrimp paste
+category: condiment
+base: mass
+units: g kg tbsp
+density: 1.1
+yield: 100%
+
+ingredient red-curry-paste
+name: Red curry paste
+category: condiment
+base: mass
+units: g tbsp
+density: 1.1
+yield: 100%
+
+ingredient ginger-garlic-paste
+name: Ginger-garlic paste
+category: condiment
+base: mass
+units: g tsp tbsp
+density: 1
+yield: 100%
+
+ingredient tamarind-juice
+name: Tamarind juice
+category: condiment
+base: volume
+units: ml tbsp
+yield: 100%
+
+ingredient white-vinegar
+name: White vinegar
+category: condiment
+base: volume
+units: ml l tsp tbsp
+yield: 100%
+
+ingredient white-wine-vinegar
+name: White wine vinegar
+category: condiment
+base: volume
+units: ml tbsp
+yield: 100%
+
+ingredient red-wine-vinegar
+name: Red wine vinegar
+category: condiment
+base: volume
+units: ml tbsp
+yield: 100%
+
+ingredient cider-vinegar
+name: Cider vinegar
+category: condiment
+base: volume
+units: ml tbsp
 yield: 100%

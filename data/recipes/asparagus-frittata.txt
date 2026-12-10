@@ -1,0 +1,35 @@
+recipe asparagus-frittata
+name: Asparagus Frittata
+cuisine: italian
+kind: egg
+servings: 4
+main: egg
+
+source-title: Cookbook:Asparagus Frittata (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Asparagus_Frittata
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Asparagus_Frittata&oldid=4522469
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Spoon measures kept as metric spoons; wrote pinches as 1/8 tsp. Wrote 1 bunch of asparagus as 450 g. Chose fresh basil over dried. Oven temperature given in Celsius only. Added a preparation time. Reworded the steps. Added scaling rules.
+
+ingredients
+1 tbsp olive-oil | linear
+2 each garlic | linear | cloves, minced
+450 g asparagus | linear | one bunch, trimmed and chopped
+8 each egg | linear | large
+3 tsp milk | linear
+2 tsp basil | reduced | fresh, chopped
+0.125 tsp salt | reduced | a pinch
+0.125 tsp black-pepper | reduced | a pinch
+3 tbsp parmesan | linear | grated
+
+steps
+3 min | active | bowl | In a bowl, beat together the eggs, milk, basil, salt and pepper. Set aside.
+3 min | active | oven, frying-pan | Preheat the oven broiler to 175°C. Heat the olive oil in an oven-safe frying pan of about 30 cm over medium heat.
+1 min | active | frying-pan | When the oil is hot, add the garlic and sauté for about a minute, until fragrant.
+5 min | active | frying-pan | Add the asparagus and sauté for about 5 minutes, until it starts to become tender.
+4 min | passive | frying-pan | Pour in the egg mixture and cook for about 4 minutes, until bubbles start to form in the centre.
+1 min | active | frying-pan | Sprinkle the Parmesan on top and move the pan straight to the oven.
+3 min | passive | oven, frying-pan | Cook under the broiler for about 3 minutes, until the top puffs and browns.
+1 min | active | - | Take the pan out carefully, cut the frittata into wedges and serve at once.

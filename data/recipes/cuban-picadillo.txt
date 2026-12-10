@@ -1,0 +1,37 @@
+recipe cuban-picadillo
+name: Cuban Picadillo
+cuisine: cuban
+kind: beef
+servings: 6
+main: ground-beef
+
+source-title: Cookbook:Cuban Picadillo (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Cuban_Picadillo
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Cuban_Picadillo&oldid=4493948
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (2 lb beef to 900 g, 15 oz can to 425 g, 1/2 cup raisins to 75 g, 1/2 cup olives to 70 g, cups to ml). Chose 6 servings from the range 6-8. Salt and pepper are "to taste" in the source; we chose 1 tsp and 1/2 tsp. The source lists the vinegar but never adds it; we add it with the olives. Reworded the steps. Added scaling rules.
+
+ingredients
+900 g ground-beef | linear
+60 ml olive-oil | linear | divided
+240 ml onion | linear | sweet, diced
+1 each bell-pepper | linear | green, diced
+1 tbsp garlic | linear | chopped
+425 g tomato-sauce | linear
+2 tsp ground-cumin | reduced
+2 tsp dried-oregano | reduced
+75 g raisins | linear
+70 g green-olives | linear | chopped
+2 tbsp red-wine-vinegar | linear
+1 tsp salt | reduced | or to taste
+0.5 tsp black-pepper | reduced | freshly ground, or to taste
+
+steps
+8 min | active | skillet | In a large skillet, brown the beef in 2 tablespoons of the olive oil over high heat. Drain and set aside.
+5 min | active | skillet | In the same skillet, lightly brown the onion, bell pepper and garlic in the remaining oil.
+2 min | active | skillet | Add the tomato sauce, cumin and oregano and bring to a boil.
+20 min | passive | skillet | Reduce the heat and simmer for 20 minutes, stirring occasionally, until thickened.
+2 min | active | skillet | Stir in the beef, raisins, olives and vinegar and season with salt and pepper.
+10 min | passive | skillet | Bring back to a boil and simmer for 10 minutes. Serve over steamed rice.

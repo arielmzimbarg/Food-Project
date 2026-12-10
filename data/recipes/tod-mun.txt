@@ -1,0 +1,33 @@
+recipe tod-mun
+name: Tod Mun (Thai Fish Cakes)
+cuisine: thai
+kind: fish
+servings: 4
+main: white-fish
+
+source-title: Cookbook:Tod Mun (Thai Fish Cakes) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Tod_Mun_(Thai_Fish_Cakes)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Tod_Mun_(Thai_Fish_Cakes)&oldid=4535142
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives. The source says "1/2 teaspoon (7.5 ml)" of salt, which do not agree; we used 1/2 tsp. Ground fish is entered as white fish. The source gives no servings or times; we chose 4 servings and our own times. Converted 1/2 inch to 1 cm. Reworded the steps. Added scaling rules.
+
+ingredients
+120 ml vegetable-oil | fixed | for frying
+1 tbsp sugar | linear
+0.5 tsp salt | reduced
+120 g green-beans | linear
+360 g white-fish | linear | ground, or fish paste
+1 tbsp red-curry-paste | linear
+1 each egg | linear
+3 each lime-leaf | reduced
+
+steps
+2 min | active | cutting-board, knife | Stack the lime leaves, roll them into a tube and slice them into thin strips.
+3 min | active | cutting-board, knife | Slice the green beans into small pieces of about 1 cm.
+5 min | active | cutting-board, knife | Mince the fish.
+3 min | active | bowl | Mix everything except the green beans, lime leaves and oil in a bowl and stir until smooth.
+1 min | active | bowl | Add the green beans and lime leaves and stir again.
+2 min | active | frying-pan | Heat the oil in a frying pan to a medium temperature.
+15 min | active | frying-pan | Drop tablespoons of the mixture into the pan and flatten them slightly. When the bottom is cooked, turn them over. Drain the cooked cakes on a paper towel and carry on with the rest of the mixture.

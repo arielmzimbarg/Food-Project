@@ -1,0 +1,34 @@
+recipe texas-chili
+name: Original Texas-Style Chili
+cuisine: american
+kind: beef
+servings: 6
+main: stewing-beef
+
+source-title: Cookbook:Original Texas-Style Chili (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Original_Texas-Style_Chili
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Original_Texas-Style_Chili&oldid=4518786
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives. Chose 6 servings from the range 6-8. The source asks for "a little" cooking oil; we chose 1 tbsp. Tabasco sauce is entered as hot pepper sauce. Dropped the long background notes. Reworded the steps. Added scaling rules.
+
+ingredients
+1.3 kg stewing-beef | linear | or other meat
+55 g beef-suet | linear
+4 each dried-chile-pod | reduced | skinned and blistered, or sun-dried
+1 tbsp dried-oregano | reduced
+1 tbsp cumin-seeds | reduced | crushed
+1 tbsp salt | reduced
+1 tsp cayenne | reduced
+1 tbsp hot-sauce | reduced optional
+2 each garlic | linear | cloves, chopped, or more to taste
+2 tbsp masa-harina | linear | heaping
+1 tbsp vegetable-oil | fixed | for searing, not lard
+
+steps
+10 min | active | large-pot | Sear the beef in a little oil until lightly browned.
+30 min | passive | large-pot | Add the suet and chile pods and just enough water to keep the meat from burning. Bring to a boil, lower the heat, cover and simmer for about 30 minutes.
+60 min | passive | large-pot | Take the pot off the stove and add the oregano, cumin, salt, cayenne, hot sauce and garlic. Bring to a boil again, lower the heat and simmer for another hour with the lid on, stirring only when needed and adding as little water as possible.
+5 min | active | large-pot | Take the pot off the stove and skim off most of the grease.
+30 min | passive | large-pot | Mix in the masa harina to thicken the chili and simmer for about 30 minutes more, until the meat is done, tasting and adjusting the seasoning.

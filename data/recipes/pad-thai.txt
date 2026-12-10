@@ -1,0 +1,43 @@
+recipe pad-thai
+name: Pad Thai
+cuisine: thai
+kind: pasta
+servings: 3
+main: rice-noodles
+
+source-title: Cookbook:Pad Thai (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Pad_Thai
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Pad_Thai&oldid=4581549
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives; wrote 175 ml of chopped peanuts as 105 g. Chose 3 servings from the range 2-3. Chose shrimp from the proteins the source suggests. The source asks for "assorted vegetables" without amounts; we entered 1 shredded carrot. Chose 7 minutes from the range 6-8 and added times where the source gives none. Reworded the steps. Added scaling rules.
+
+ingredients
+225 g rice-noodles | linear
+60 ml fish-sauce | linear
+50 ml white-vinegar | linear | or rice vinegar
+75 ml tamarind-juice | linear
+75 ml palm-sugar | linear | or granulated sugar
+60 ml vegetable-oil | linear
+2 each garlic | linear | cloves, chopped
+2 tbsp chili-flakes | reduced | or to taste
+225 g shrimp | linear | or tofu, chicken, squid or beef
+1 each carrot | linear optional | shredded; or other vegetables
+2 each egg | linear
+4 each green-onion | linear | chopped
+340 g bean-sprouts | linear
+105 g peanuts | linear | unroasted, chopped
+0.5 each lime | fixed optional | a wedge, to garnish
+1 tbsp cilantro | fixed optional | leaves, to garnish
+
+steps
+20 min | passive | bowl | Soak the noodles in warm water for about 20 minutes and strain. Or pour boiling water over them and leave for 7 minutes.
+2 min | active | bowl | Mix the fish sauce, vinegar, sugar and tamarind juice in a small bowl.
+1 min | active | wok | Heat the oil in a wok on high and brown the garlic and chili flakes for a minute.
+7 min | active | wok | Add the shrimp and cook until browned, 6 to 8 minutes.
+3 min | active | wok | Add the vegetables and cook until tender.
+3 min | active | wok | Add the noodles. Crack the eggs over them, let them cook, then mix them in.
+1 min | active | wok | Pour in the fish sauce mixture, mix everything and turn the heat down to medium.
+2 min | active | wok | Add the green onions and bean sprouts and stir-fry for 2 more minutes.
+1 min | active | - | Serve on a large plate, garnished with the chopped peanuts and, if you like, cilantro and a wedge of lime.

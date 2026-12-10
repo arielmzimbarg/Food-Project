@@ -1,0 +1,33 @@
+recipe falafel
+name: Falafel
+cuisine: middle-eastern
+kind: beans
+servings: 4
+main: chickpeas
+
+source-title: Cookbook:Falafel (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Falafel
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Falafel&oldid=4515539
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the 480 g of chickpeas the source gives and converted 1/2 cup oil to 120 ml. The source's gram figures for the spices are not usable; kept the teaspoons. The source gives no servings or times; we chose 4 servings and our own times. The overnight soak is entered as 480 minutes. Reworded the steps. Added scaling rules.
+
+ingredients
+480 g chickpeas | linear | dried
+4 each garlic | linear | cloves, peeled and sliced
+4 tbsp parsley | linear | chopped
+1 each onion | linear | cut into chunks
+1 tsp ground-coriander | reduced
+1 tsp ground-cumin | reduced
+1 tsp cayenne | reduced
+1 tsp baking-powder | linear
+6 tbsp flour | linear
+120 ml vegetable-oil | fixed | sunflower or corn oil, for frying
+
+steps
+480 min | passive | bowl | The night before, put the chickpeas in a bowl and cover them well with water; they will expand. Drain, rinse and dry them before using.
+5 min | active | food-processor | Purée the chickpeas in a food processor or blender. Add everything else except the oil and process until well mixed.
+10 min | active | - | Shape into balls, using about 1 tablespoon of the mixture for each.
+12 min | active | skillet | Heat the oil in a medium skillet over medium-high heat. Add the balls and brown them on all sides.
+1 min | active | - | Serve with pita.

@@ -1,0 +1,34 @@
+recipe moqueca-de-peixe
+name: Moqueca de Peixe (Brazilian Fish Stew)
+cuisine: brazilian
+kind: fish
+servings: 5
+main: white-fish
+
+source-title: Cookbook:Moqueca de Peixe (Brazilian Seafood Stew) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Moqueca_de_Peixe_(Brazilian_Seafood_Stew)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Moqueca_de_Peixe_(Brazilian_Seafood_Stew)&oldid=4518657
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already metric. Wrote 4 cilantro stems as 10 g. Salt and pepper have no amounts in the source; we chose 1 tsp and 1/2 tsp. Reworded the steps. Added scaling rules.
+
+ingredients
+1 kg white-fish | linear | fresh, cut into strips two fingers wide
+1 each lemon | linear | juiced
+2 each onion | linear | medium, sliced into rings
+2 each bell-pepper | linear | one red and one green, sliced into rings
+1 each garlic | linear | clove, pressed
+4 each tomato | linear | ripe, chopped, skinned if you like
+10 g cilantro | linear | about 4 stems with leaves, finely chopped
+12 tbsp palm-oil | linear | azeite de dendê; do not leave it out
+200 ml coconut-milk | linear
+1 tsp salt | reduced | or to taste
+0.5 tsp black-pepper | reduced | finely ground, for the marinade
+
+steps
+60 min | passive | bowl | Leave the fish in a marinade of the lemon juice and pepper for at least 1 hour.
+5 min | active | large-pot | Layer the fish, onions, bell peppers, garlic, tomatoes and cilantro in a pot, in several layers.
+20 min | passive | large-pot | Pour the palm oil and coconut milk over everything and boil for 20 minutes. From time to time ladle liquid from the bottom over the top, taking care not to break the fish.
+1 min | active | large-pot | Season with salt to taste.
+1 min | active | - | Serve with white rice.

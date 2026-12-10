@@ -1,0 +1,34 @@
+recipe cajun-red-beans-and-rice
+name: Cajun Red Beans and Rice
+cuisine: american
+kind: beans
+servings: 6
+main: red-beans
+
+source-title: Cookbook:Cajun Red Beans and Rice (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Cajun_Red_Beans_and_Rice
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Cajun_Red_Beans_and_Rice&oldid=4534245
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (1 lb beans to 450 g, 2 cups chopped celery to 240 g, 4 cups cooked rice to 640 g, 10 cups water to 2.4 litres). Chose 1.75 kg of ham hocks from the range 1.5-2 kg. The 2 cups each of chopped onion and bell pepper are entered as the 1 each the source also gives. The branded seasoning and sauce are entered as Cajun seasoning and hot pepper sauce. The source says it serves "6 people for 2-3 days"; entered as 6. The source lists the hot sauce but never adds it; we add it with the seasoning. The overnight soak is entered as 480 minutes. Reworded the steps. Added scaling rules.
+
+ingredients
+450 g red-beans | linear | dried; kidney beans or cowpeas
+1.75 kg ham-hock | linear | 6 large
+240 g celery | linear | finely chopped
+1 each onion | linear | large, finely chopped
+1 each bell-pepper | linear | large, finely chopped
+5 each bay-leaf | fixed
+3 tbsp cajun-seasoning | reduced
+1 tbsp hot-sauce | reduced
+640 g cooked-rice | linear
+
+steps
+480 min | passive | bowl | Cover the beans with water and soak overnight. Drain.
+10 min | active | large-pot | Put the ham hocks, celery, onion, bell pepper, bay leaves, seasoning and hot sauce in a large pot with 2.4 litres of water. Cover and bring to a boil.
+60 min | passive | large-pot | Simmer, stirring occasionally, for about an hour after it boils, until the meat is fork tender.
+5 min | active | large-pot | Take the ham hocks out and set aside. Skim the fat from the pot and discard it.
+45 min | active | large-pot | Take out much of the liquid, add the drained beans, and pour back just enough liquid to cover them. Simmer for about 45 minutes, stirring often and adding liquid to keep the beans covered, until they just begin to break up and the liquid turns creamy. If the beans start to scorch, do not stir; move them to another pot without scraping the bottom.
+45 min | passive | large-pot | Add the ham hocks and cook for 45 minutes more.
+3 min | active | - | Serve at once on a heated platter: a mound of rice at one end, the ham hocks at the other and the beans in the middle.

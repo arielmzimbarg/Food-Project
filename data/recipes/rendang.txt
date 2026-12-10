@@ -1,0 +1,39 @@
+recipe rendang
+name: Rendang (Indonesian Beef and Coconut Stew)
+cuisine: indonesian
+kind: beef
+servings: 10
+main: stewing-beef
+
+source-title: Cookbook:Rendang (Indonesian Beef and Coconut Stew) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Rendang_(Indonesian_Beef_and_Coconut_Stew)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Rendang_(Indonesian_Beef_and_Coconut_Stew)&oldid=4541096
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already metric. Used ready-made coconut milk rather than a fresh coconut. The source lists lime leaves and lemongrass but never adds them; we add them with the meat. Chose step times within the source's 180 minutes. Reworded the steps. Added scaling rules.
+
+ingredients
+2 each garlic | linear | cloves
+4 each shallot | linear
+25 g ginger | linear
+15 g fresh-turmeric | linear
+75 g galangal | linear | young
+1 tbsp red-chili | reduced | ground
+1 tsp black-pepper | reduced
+0.5 each nutmeg | reduced | dried
+2 each candlenut | linear
+0.5 tbsp salt | reduced
+1 tbsp palm-sugar | linear | gula jawa
+1 kg stewing-beef | linear | cut into big cubes, about 20 pieces
+4 each lime-leaf | reduced
+1 each lemongrass | reduced | one stalk
+2 l coconut-milk | linear
+
+steps
+10 min | active | food-processor | Grind all the spice paste ingredients together: garlic, shallots, ginger, turmeric, galangal, chile, pepper, nutmeg, candlenuts, salt and palm sugar.
+60 min | passive | bowl | Marinate the meat in the spice paste for at least 1 hour.
+20 min | active | large-pot | Heat the coconut milk over low heat, stirring, until some oil rises to the surface, at least 20 minutes.
+5 min | active | wok | Move the meat and spice paste to a large wok or pot with the lime leaves and lemongrass. Cover with 300 ml of the hot coconut milk.
+25 min | passive | wok | Cook over medium-low heat, stirring occasionally, until half of the coconut milk has evaporated.
+90 min | passive | wok | Add another 100 ml of hot coconut milk and stir until almost all of it has evaporated. Keep adding coconut milk 100 ml at a time, each time cooking until the last addition has evaporated, until the meat is tender (at least 1.5 hours) and the liquid has reduced to a spicy sauce.

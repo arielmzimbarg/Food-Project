@@ -1,0 +1,31 @@
+recipe naporitan
+name: Naporitan (Japanese Ketchup Spaghetti)
+cuisine: japanese
+kind: pasta
+servings: 2
+main: spaghetti
+
+source-title: Cookbook:Spaghetti with Meat Sauce (Naporitan) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Spaghetti_with_Meat_Sauce_(Naporitan)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Spaghetti_with_Meat_Sauce_(Naporitan)&oldid=4516488
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives and converted 1/3 cup ketchup to 80 ml and 8 cups water to 2 litres. Chose sausage over ham. Pepper is "to taste"; we chose 1/8 tsp. The 2 tbsp of salt is for the pasta water. The source gives no times; all times are our estimates. Reworded the steps. Added scaling rules.
+
+ingredients
+170 g spaghetti | linear
+1 each bell-pepper | linear | green, thinly sliced
+0.5 each onion | linear | small, thinly sliced
+110 g sausage | linear | or ham, sliced
+80 ml ketchup | linear
+2 tsp butter | linear
+2 tsp vegetable-oil | linear
+2 tbsp salt | reduced | for the pasta water
+0.125 tsp black-pepper | reduced | or to taste
+
+steps
+15 min | passive | large-pot | Bring about 2 litres of water with the salt to a boil in a large pot over high heat and cook the spaghetti following the packet.
+5 min | active | skillet | Meanwhile, heat the oil in a large skillet and stir-fry the onion, bell pepper and sausage over medium heat until soft. Season with pepper and a little salt.
+2 min | active | skillet | Add the drained spaghetti and stir-fry it with the rest.
+2 min | active | skillet | Add the ketchup and keep stir-frying. Mix in the butter and turn off the heat.

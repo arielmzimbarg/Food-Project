@@ -1,0 +1,33 @@
+recipe khao-pad
+name: Khao Pad (Thai Fried Rice)
+cuisine: thai
+kind: rice
+servings: 2
+main: cooked-rice
+
+source-title: Cookbook:Khao Pad (Thai Fried Rice) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Khao_Pad_(Thai_Fried_Rice)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Khao_Pad_(Thai_Fried_Rice)&oldid=4512943
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted 2 cups of cooked rice to 320 g and 1 cup of cooked meat to 150 g. Chose shrimp from the meats the source suggests. The source gives no servings, no times and no amount of spring onion; we chose 2 servings, our own times and 2 spring onions. Reworded the steps. Added scaling rules.
+
+ingredients
+1 tbsp vegetable-oil | linear
+1 tbsp garlic | linear | minced
+2 each egg | linear
+320 g cooked-rice | linear | cooled
+1 tbsp fish-sauce | linear
+1 tbsp soy-sauce | linear
+150 g shrimp | linear | cooked; or cooked pork or chicken
+2 tsp sugar | linear
+0.5 tsp black-pepper | reduced | ground
+2 each green-onion | linear optional | sliced, as much as you like
+
+steps
+2 min | active | wok | Heat a frying pan or wok and add the oil, then the garlic. Stir-fry until fragrant.
+2 min | active | wok | Add the eggs and stir-fry until cooked.
+3 min | active | wok | Add the rice and stir-fry.
+3 min | active | wok | Season with the fish sauce, soy sauce and sugar and keep frying until the rice is crumbly.
+2 min | active | wok | Add the shrimp, pepper and green onions, stir until heated through and move to a serving dish.

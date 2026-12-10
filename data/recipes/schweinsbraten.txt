@@ -1,0 +1,32 @@
+recipe schweinsbraten
+name: Schweinsbraten (Roast Pork with Potatoes and Onions)
+cuisine: austrian
+kind: pork
+servings: 6
+main: pork-shoulder
+
+source-title: Cookbook:Roasted Pork with Potatoes and Onions (Schweinsbraten) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Roasted_Pork_with_Potatoes_and_Onions_(Schweinsbraten)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Roasted_Pork_with_Potatoes_and_Onions_(Schweinsbraten)&oldid=4508129
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted the 12 oz bottle of beer to 355 ml and inches to cm; wrote pinches as 1/8 tsp. Chose 6 servings from the range 6-8 and 40 minutes from the range 30-45. The source names only "pork"; entered as pork shoulder with the fat on. Merged steps. Reworded the steps. Added scaling rules.
+
+ingredients
+355 ml lager-beer | linear
+1.5 kg pork-shoulder | linear | one piece, with the fat on
+8 each potato | linear | medium, peeled
+2 tbsp caraway-seeds | reduced
+0.125 tsp salt | reduced | a pinch, or to taste
+0.125 tsp black-pepper | reduced | a pinch, freshly milled, or to taste
+1 each garlic | linear | clove, crushed
+2 each onion | linear | medium, half in rings and half thinly sliced
+
+steps
+10 min | active | cutting-board, knife | Preheat the oven. Wash the meat and pat it dry. For a crisp top, cut a diamond pattern about 2.5 cm wide into the fat side. Rub the salt, pepper and garlic well into the meat.
+5 min | active | roasting-tray | Fill a roasting tray with water to a depth of 2 cm and put the meat in fat side down. Sprinkle with caraway seeds and lay onion rings on it. Put the peeled, washed potatoes next to the roast.
+60 min | passive | oven, roasting-tray | Roast at 220°C for about 1 hour.
+5 min | active | roasting-tray | When the potatoes are soft, take them out and cover them with foil. Turn the meat fat side up and sprinkle it again with caraway seeds and thinly sliced onion.
+40 min | passive | oven, roasting-tray | Roast for another 30 to 45 minutes, basting often with a little of the juices or beer and adding water if there is not enough liquid. Brush the rind with cold beer towards the end so it crackles. The meat is done when the juices run clear and the crust is brown and crunchy.
+5 min | active | roasting-tray | Deglaze the tray with beer and hot water, scraping up the browned bits, and season with salt and pepper. Slice the meat thinly and serve with the gravy and potatoes.

@@ -1,0 +1,32 @@
+recipe pasta-e-fagioli
+name: Pasta e Fagioli (Pasta and Bean Soup)
+cuisine: italian
+kind: beans
+servings: 6
+main: white-beans
+
+source-title: Cookbook:Pasta and Bean Soup (Pasta e Fagioli) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Pasta_and_Bean_Soup_(Pasta_e_Fagioli)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Pasta_and_Bean_Soup_(Pasta_e_Fagioli)&oldid=4525005
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (1 lb beans to 450 g, 1 cup oil to 240 ml, 1/2 lb macaroni to 225 g). Chose the overnight soak (entered as 480 minutes) over the quick soak. Salt is "to taste" and parsley has no amount; we chose 1 tsp and 2 tbsp. Added our own times for the steps the source does not time. Reworded the steps. Added scaling rules.
+
+ingredients
+450 g white-beans | linear | dried
+240 ml olive-oil | linear
+1 each garlic | linear | whole clove, unpeeled
+1 each bay-leaf | fixed
+1 tsp chili-flakes | reduced | crushed or ground hot red pepper, or more
+2 tbsp parsley | fixed optional | fresh, to garnish
+225 g macaroni | linear | small; whole wheat is best
+1 tsp salt | reduced | or to taste
+
+steps
+480 min | passive | large-pot | Put the washed beans in salted water, 3 parts water to 1 part beans, and soak overnight. Or bring to a boil, boil for 2 minutes and let stand, covered, for 1 hour.
+10 min | active | large-pot | Do not drain the beans. Bring them to a boil, skim off the foam and add the oil, garlic and bay leaf.
+120 min | passive | large-pot | Simmer for about 2 hours, until tender.
+7 min | passive | saucepan | Cook the pasta for 6 to 7 minutes, without letting it get too soft. Drain it and save some of the water.
+5 min | active | large-pot | Stir the pasta and red pepper into the beans and simmer until the pasta is al dente, adding some of the saved water if needed.
+1 min | active | - | Garnish with more red pepper to taste and the parsley.

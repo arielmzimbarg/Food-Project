@@ -1,0 +1,40 @@
+recipe arroz-con-frijoles-negros
+name: Arroz con Frijoles Negros (Rice with Black Beans)
+cuisine: cuban
+kind: beans
+servings: 8
+main: black-beans
+
+source-title: Cookbook:Rice with Black Beans (Arroz con Frijoles Negros) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Rice_with_Black_Beans_(Arroz_con_Frijoles_Negros)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Rice_with_Black_Beans_(Arroz_con_Frijoles_Negros)&oldid=4525536
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric 500 g of beans and converted cups to metric (2 cups rice to 370 g, water to litres). The source lists 1/3 cup of olive oil plus more "see below"; the steps use 6 tbsp in all, entered as 90 ml. Chose sugar over sweetener. Chose 8 minutes from the range 5-10. The overnight soak is entered as 480 minutes. Reworded the steps. Added scaling rules.
+
+ingredients
+500 g black-beans | linear | dried
+1 each bell-pepper | linear | green, large, halved and seeded; one half goes in the soaking water
+90 ml olive-oil | linear | in three lots of 2 tbsp
+1 each onion | linear | large, chopped
+4 each garlic | linear | cloves, smashed and chopped
+1 each bell-pepper | linear | green, large, seeded and chopped
+4 tsp salt | reduced
+0.5 tsp black-pepper | reduced
+1 tsp dried-oregano | reduced
+1 each bay-leaf | fixed
+2 tbsp sugar | linear
+2 tbsp cider-vinegar | linear
+2 tbsp white-wine | linear | dry; cooking wine or dry sherry is fine
+370 g rice | linear | converted
+
+steps
+480 min | passive | large-pot | The night before, wash the beans and soak them in a large pot with 2.4 litres of water and half a green pepper.
+60 min | passive | large-pot | The next day, cook the beans in the same water at a low boil, stirring occasionally, for about an hour, until softer.
+8 min | active | frying-pan | Heat 2 tablespoons of the oil in a frying pan and sauté the onion, garlic and chopped green pepper (the sofrito) for 5 to 10 minutes, until soft.
+5 min | active | blender, frying-pan | Blend a cup of the soft beans with some of their liquid until smooth. Mix it into the sofrito, then add the contents of the frying pan to the pot of beans with the salt, pepper, oregano, bay leaf and sugar.
+60 min | passive | large-pot | Boil for about another hour, stirring occasionally, then add the vinegar and wine.
+60 min | passive | large-pot | Boil for about another hour to thicken. Add 2 tablespoons of olive oil.
+22 min | passive | saucepan | Meanwhile, in another large saucepan, combine the rice, 1.1 litres of water and 2 tablespoons of olive oil. Bring to a boil, then simmer for about 20 minutes.
+1 min | active | saucepan | Fluff the rice with a fork once the water has evaporated and serve with the beans.

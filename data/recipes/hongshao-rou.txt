@@ -1,0 +1,33 @@
+recipe hongshao-rou
+name: Hongshao Rou (Red Braised Pork Belly)
+cuisine: chinese
+kind: pork
+servings: 4
+main: pork-belly
+
+source-title: Cookbook:Hongshao Rou (Red Braised Pork Belly) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Hongshao_Rou_(Red_Braised_Pork_Belly)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Hongshao_Rou_(Red_Braised_Pork_Belly)&oldid=4512050
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already metric. Chose chicken stock over pork stock. Dropped the optional overnight rest. Added our own times for the steps the source does not time. Reworded the steps. Added scaling rules.
+
+ingredients
+700 g pork-belly | linear | cubed
+3 tbsp vegetable-oil | linear
+2 tbsp sugar | linear
+350 ml chicken-stock | linear | or pork stock
+1 tbsp ginger | linear | minced
+2 tbsp dark-soy-sauce | linear
+50 ml rice-wine | linear | Shaoxing
+3 each star-anise | reduced
+4 each green-onion | linear | small, sliced
+
+steps
+3 min | active | saucepan | In a medium saucepan over high heat, heat the oil and sugar together until the sugar melts and turns brown.
+5 min | active | saucepan | Add the cubed pork and brown it all over.
+2 min | active | saucepan | Reduce the heat and add the stock, ginger, star anise, soy sauce and rice wine.
+40 min | passive | saucepan | Cover tightly and simmer for 40 minutes, stirring occasionally so it does not burn at the bottom.
+10 min | active | saucepan | Remove the lid, add most of the green onions and boil the sauce until only a thick, dark gravy is left.
+1 min | active | - | Serve with rice, garnished with the remaining sliced green onion.

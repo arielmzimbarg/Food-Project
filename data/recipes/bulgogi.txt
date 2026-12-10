@@ -1,0 +1,32 @@
+recipe bulgogi
+name: Bulgogi
+cuisine: korean
+kind: beef
+servings: 6
+main: beef-steak
+
+source-title: Cookbook:Bulgogi (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Bulgogi
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Bulgogi&oldid=4610539
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (1 lb beef to 450 g, cups to ml, 1/4 cup sugar to 50 g). Chose 1.5 tbsp garlic from the range 1-2. The source gives no times; all times are our estimates. Reworded the steps. Added scaling rules.
+
+ingredients
+450 g beef-steak | linear | suitable for grilling, sliced as thin as possible
+3 each green-onion | linear | sliced on the bias
+4 each mushroom | linear optional | button, sliced
+0.5 each onion | linear optional | thinly sliced
+180 ml soy-sauce | linear
+50 g sugar | linear
+60 ml sesame-oil | linear
+4 tsp black-pepper | reduced
+1.5 tbsp garlic | linear | minced
+1 tbsp mirin | linear optional
+
+steps
+5 min | active | bowl | Combine all the ingredients in a big bowl.
+30 min | passive | bowl | Marinate for at least 30 minutes; overnight gives the best flavour and the most tender meat.
+10 min | active | grill | Grill the beef.
+1 min | active | - | Serve with rice.

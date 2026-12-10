@@ -1,0 +1,35 @@
+recipe risotto-alla-milanese
+name: Risotto alla Milanese
+cuisine: italian
+kind: rice
+servings: 6
+main: risotto-rice
+
+source-title: Cookbook:Risotto alla Milanese (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Risotto_alla_Milanese
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Risotto_alla_Milanese&oldid=4517968
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (cups to ml; 1.5 cups rice to 300 g). Chose 6 servings from the range 6-8 and 900 ml broth from the range 3.5-4 cups. Chose butter over margarine; wrote a dash of pepper as 1/8 tsp. Dropped the optional garnish. Merged steps. Reworded the steps. Added scaling rules.
+
+ingredients
+0.25 tsp saffron | reduced | threads
+900 ml chicken-stock | linear
+7 tbsp butter | linear | divided
+1 each onion | linear | large, chopped
+300 g risotto-rice | linear | uncooked
+120 ml white-wine | linear | dry
+0.5 tsp salt | reduced
+0.125 tsp black-pepper | reduced | a dash
+60 ml parmesan | linear | freshly grated
+
+steps
+2 min | active | mortar | Crush the saffron to a powder.
+5 min | passive | saucepan | Bring the stock to a boil in a small saucepan over medium heat, then keep it hot over low heat. Stir 120 ml of the stock into the saffron to dissolve it and set aside.
+6 min | active | skillet | Melt 6 tablespoons of the butter in a large, heavy skillet over medium heat until bubbly. Add the onion and cook, stirring, for 5 minutes until soft.
+2 min | active | skillet | Stir in the rice and cook, stirring, for 2 minutes.
+5 min | active | skillet | Stir in the wine, salt and pepper and cook uncovered over medium-high heat for 3 to 5 minutes, stirring occasionally, until the wine has evaporated.
+12 min | active | skillet | Reduce the heat to medium-low to keep a simmer. Stir in 120 ml of hot stock and cook, stirring, until absorbed. Repeat 3 more times.
+8 min | active | skillet | Add the saffron stock and cook until absorbed. Keep adding stock 120 ml at a time, stirring, until the rice is tender but firm and slightly creamy, about 20 minutes of cooking in all. Not all the stock may be needed.
+1 min | active | skillet | Take off the heat, stir in the remaining tablespoon of butter and the cheese and serve at once.

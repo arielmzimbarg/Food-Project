@@ -1,0 +1,29 @@
+recipe tortilla-de-patatas
+name: Tortilla de Patatas (Spanish Potato Omelette)
+cuisine: spanish
+kind: egg
+servings: 4
+main: egg
+
+source-title: Cookbook:Tortilla de Patatas (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Tortilla_de_Patatas
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Tortilla_de_Patatas&oldid=4517810
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: The source says "3 lb (1200 g)" of potatoes; we used 1.2 kg. Converted 2 cups of oil to 480 ml and the frying temperature to Celsius. The source gives no servings, no amount of salt and few times; we chose 4 servings, 1 tsp salt and our own times. Reworded the steps. Added scaling rules.
+
+ingredients
+1.2 kg potato | linear
+4 each egg | linear
+480 ml olive-oil | fixed | for frying; most of it is drained off
+1 tsp salt | reduced | or to taste
+
+steps
+10 min | active | cutting-board, knife | Peel the potatoes and cut them into small cubes or thin round slices. Sprinkle with salt and let any water drain off while the oil heats to about 175°C in a large frying pan.
+15 min | active | frying-pan | Fry the potatoes until very slightly golden. For a drier, thicker tortilla, lower the heat and let them cook gently until soft.
+2 min | active | bowl | Lift the potatoes out of the oil and drain them. Beat the eggs, add salt to taste and mix in the potatoes.
+10 min | passive | bowl | Leave the potatoes to soak in the egg for 10 minutes.
+5 min | active | frying-pan | Heat 1 tablespoon of the olive oil in a smaller frying pan until smoking hot and add the potato and egg mixture. Shake the pan so it does not stick or burn.
+5 min | active | frying-pan | After a few minutes, turn the omelette over with the help of a flat lid or a large plate and cook until golden on the other side.
+1 min | active | - | Serve hot or cold with a salad.

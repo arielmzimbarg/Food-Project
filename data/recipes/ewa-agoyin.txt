@@ -1,0 +1,33 @@
+recipe ewa-agoyin
+name: Ewa Agoyin (Nigerian Mashed Beans with Pepper Sauce)
+cuisine: nigerian
+kind: beans
+servings: 6
+main: brown-beans
+
+source-title: Cookbook:Nigerian Ewa Agoyin (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Nigerian_Ewa_Agoyin
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Nigerian_Ewa_Agoyin&oldid=4682734
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (4 cups beans to 750 g, 1 cup palm oil to 240 ml); the source's "1 spoon" of crayfish is entered as 1 tbsp. Chose 9 dried chiles from the range 8-10 and 2 tsp locust beans from 2-3; "a little garlic or ginger" is entered as 1 garlic clove; salt "to taste" as 1 tsp. The source lists crayfish and locust beans but never adds them; we add them to the sauce. The source gives no servings; we chose 6. Split its 1 hour 30 minutes across the steps. Reworded the steps. Added scaling rules.
+
+ingredients
+750 g brown-beans | linear | or honey beans
+1 tsp salt | reduced | or to taste
+9 each dried-chili | reduced
+1 each onion | linear | chopped
+240 ml palm-oil | linear
+1 each stock-cube | reduced
+1 tbsp ground-crayfish | reduced
+1 each garlic | linear optional | clove; or a little ginger
+2 tsp locust-beans | reduced
+
+steps
+60 min | passive | large-pot | Cook the beans in plenty of water until they are extremely soft and mushy.
+5 min | active | large-pot | Stir or lightly mash the beans to a smooth, thick porridge. Season with salt and set aside.
+5 min | active | blender | Blend or grind the dried chiles.
+15 min | active | saucepan | Fry the ground chiles with the chopped onion in the palm oil, slowly, until dark, thick and smoky.
+5 min | active | saucepan | Add salt, the stock cube, crayfish, garlic and locust beans and keep frying until the oil rises and the sauce is well cooked.
+1 min | active | - | Spoon the hot pepper sauce over the mashed beans and serve.

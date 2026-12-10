@@ -1,0 +1,32 @@
+recipe pernil-asado
+name: Pernil Asado (Roasted Pork Shoulder)
+cuisine: puerto-rican
+kind: pork
+servings: 8
+main: pork-shoulder
+
+source-title: Cookbook:Roasted Pork Shoulder (Pernil Asado) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Roasted_Pork_Shoulder_(Pernil_Asado)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Roasted_Pork_Shoulder_(Pernil_Asado)&oldid=4505979
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: The source says "4 1/2 pound (2.5 kg)", which do not agree; we used 2 kg. The source gives no servings; we chose 8. The source lists thyme but never uses it; we grind it with the other seasonings. Chose the 1 hour minimum marinade (the source prefers 3 days) and 20 minutes from the final range 15-30. Oven temperatures given in Celsius only. Reworded the steps. Added scaling rules.
+
+ingredients
+2 kg pork-shoulder | linear | one piece, skin on
+1.5 tbsp salt | reduced | kosher
+12 each garlic | linear | medium cloves, peeled
+1 tbsp black-pepper | reduced
+2 tbsp dried-oregano | reduced | whole
+2 tbsp thyme | reduced | fresh
+2 tbsp olive-oil | linear
+2 tbsp white-wine-vinegar | linear
+
+steps
+5 min | active | knife | Wash the pork shoulder. With the skin side down, use a sharp knife to make cuts in different places.
+5 min | active | mortar | Grind together the garlic, pepper, oregano, thyme and salt, then mix in the oil and vinegar.
+5 min | active | - | Fill the cuts in the pork with the mixture and rub whatever is left over the outside.
+60 min | passive | - | Leave for at least 1 hour, or in the refrigerator for up to 3 days. Take the pork out of the refrigerator 2 hours before roasting.
+210 min | passive | oven | Preheat the oven to 180°C, then roast the pork for 3.5 hours.
+20 min | passive | oven | Raise the temperature to 195°C and roast for 15 to 30 minutes more, until the skin is toasted and browned.

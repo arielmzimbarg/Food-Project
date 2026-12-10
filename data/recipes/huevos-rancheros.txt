@@ -1,0 +1,35 @@
+recipe huevos-rancheros
+name: Huevos Rancheros
+cuisine: mexican
+kind: egg
+servings: 2
+main: egg
+
+source-title: Cookbook:Huevos Rancheros (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Huevos_Rancheros
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Huevos_Rancheros&oldid=4511733
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Spoon measures kept as metric spoons; wrote a pinch as 1/8 tsp. Chile peppers, salt and pepper are "to taste" in the source; we chose 1 jalapeño, 1/4 tsp and 1/8 tsp. Chose cilantro over parsley. Added our own times for the steps the source does not time. Reworded the steps. Added scaling rules.
+
+ingredients
+3 tbsp vegetable-oil | linear
+1 each onion | linear | medium, chopped
+1 each garlic | linear optional | clove, minced
+1 each jalapeno | reduced | chopped, or other chile peppers to taste
+0.125 tsp chili-powder | reduced | a pinch
+4 each tomato | linear | plum, peeled, seeded and chopped
+2 each corn-tortilla | linear
+2 each egg | linear
+0.5 tsp sugar | linear
+0.25 tsp salt | reduced | or to taste
+0.125 tsp black-pepper | reduced | or to taste
+1 tbsp cilantro | linear optional | finely chopped
+
+steps
+5 min | active | skillet | For the ranchero sauce, heat 1 tablespoon of the oil in a skillet over medium-high heat. Add the onion and garlic and sauté for 4 to 5 minutes, until soft but not brown.
+10 min | passive | skillet | Add the tomatoes, chile, chili powder, sugar, salt and pepper and simmer for about 10 minutes, until the sauce starts to thicken.
+1 min | active | skillet | Add the cilantro, turn off the heat and cover the pan to keep the sauce warm.
+3 min | active | frying-pan | In another pan, lightly fry the tortillas in 1 tablespoon of oil. Take them out and drain them.
+4 min | active | frying-pan | Add more oil to the second pan if needed and fry the eggs sunny side up. Put the eggs on the tortillas and cover with the sauce.

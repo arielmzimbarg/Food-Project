@@ -1,0 +1,35 @@
+recipe menemen
+name: Menemen (Eggs with Onion, Green Pepper and Tomato)
+cuisine: turkish
+kind: egg
+servings: 2
+main: egg
+
+source-title: Cookbook:Menemen (Eggs with Onion, Green Pepper, and Tomato) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Menemen_(Eggs_with_Onion,_Green_Pepper,_and_Tomato)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Menemen_(Eggs_with_Onion,_Green_Pepper,_and_Tomato)&oldid=4524815
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Spoon measures kept as metric spoons. Chose 1 tsp each of oregano and paprika from the range 1-2. Salt and pepper have no amounts in the source; we chose 1/2 tsp and 1/4 tsp. Chose step times within the source's 25-30 minutes. Reworded the steps. Added scaling rules.
+
+ingredients
+4 each egg | linear
+2 each onion | linear | diced
+2 each bell-pepper | linear | green, diced
+4 each tomato | linear
+2 tbsp parsley | linear | chopped
+2 tbsp olive-oil | linear
+1 tsp dried-oregano | reduced optional
+1 tsp paprika | reduced optional
+0.5 tsp salt | reduced | or to taste
+0.25 tsp black-pepper | reduced | freshly ground, or to taste
+
+steps
+8 min | active | cutting-board, knife | Blanch, peel, seed and dice the tomatoes. Or simply grate them or grind them in a food processor.
+8 min | active | frying-pan | Dice the onions and peppers and sauté them in the olive oil until tender.
+1 min | active | frying-pan | Add the oregano and paprika, if using.
+5 min | passive | frying-pan | Add the tomatoes and cook for 5 minutes.
+1 min | active | frying-pan | Add the parsley and season with salt and pepper.
+4 min | active | bowl, frying-pan | Beat the eggs, pour them over the mixture in the pan and stir until cooked.
+1 min | active | - | Serve with Turkish bread.

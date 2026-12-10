@@ -1,0 +1,43 @@
+recipe burmese-pork-curry
+name: Burmese Pork Curry
+cuisine: burmese
+kind: pork
+servings: 4
+main: pork-shoulder
+
+source-title: Cookbook:Burmese Pork Curry (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Burmese_Pork_Curry
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Burmese_Pork_Curry&oldid=4535155
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives. Wrote the 2.5 cm piece of ginger as 15 g. The source gives no amount of lemongrass or garnish chillies; we chose 2 stalks and 2 chillies. Chose tamarind juice over concentrate. Water is in the steps, not the ingredient list. Added our own times for the steps the source does not time. Reworded the steps. Added scaling rules.
+
+ingredients
+8 each dried-chili | reduced
+15 g ginger | linear | a 2.5 cm piece, crushed
+2 each lemongrass | reduced | finely chopped
+1 tbsp galangal | linear | fresh, chopped
+1 tbsp shrimp-paste | linear
+2 tbsp brown-sugar | linear | fine, for the paste
+675 g pork-shoulder | linear | diced into chunks
+2 tsp turmeric | reduced
+1 tsp dark-soy-sauce | linear
+200 g green-beans | linear
+1 tsp brown-sugar | linear
+3 tbsp tamarind-juice | linear
+1 tbsp garlic | linear | minced
+4 each shallot | linear | finely chopped
+1 tbsp fish-sauce | linear
+2 each red-chili | fixed optional | to garnish
+
+steps
+20 min | passive | bowl | Soak the dried chillies in warm water for 20 minutes.
+10 min | active | mortar | Crush the ginger, chillies, lemongrass and galangal to a coarse paste.
+3 min | active | mortar | Add the shrimp paste and the 2 tablespoons of sugar and keep grinding to a dark, grainy paste.
+3 min | active | wok | Put the pork in a wok or large frying pan over medium heat and stir in the paste until the meat is well coated.
+10 min | active | wok | Cook over low heat, stirring occasionally, until the meat changes colour and gives up some fat and the curry smells fragrant.
+40 min | passive | wok | Stir in the turmeric, 600 ml of water and the soy sauce, then simmer gently, uncovered, for 40 minutes until the meat is tender.
+10 min | passive | steamer | Steam the beans separately for about 10 minutes.
+3 min | active | wok | Stir the teaspoon of sugar, tamarind, garlic, shallots and fish sauce into the meat until the sugar and tamarind dissolve.
+1 min | active | - | Garnish with the fresh chillies and steamed beans and serve at once.

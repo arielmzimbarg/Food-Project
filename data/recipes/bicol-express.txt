@@ -1,0 +1,32 @@
+recipe bicol-express
+name: Bicol Express
+cuisine: filipino
+kind: pork
+servings: 6
+main: pork-belly
+
+source-title: Cookbook:Bicol Express (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Bicol_Express
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Bicol_Express&oldid=4511534
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: The source measures in "spoons"; entered as tablespoons. Wrote 1 head of garlic as 10 cloves. The source gives no servings or times; we chose 6 servings and our own times. Dropped the optional monosodium glutamate. Reworded the steps. Added scaling rules.
+
+ingredients
+1 tbsp vegetable-oil | fixed
+1 each onion | linear | chopped
+10 each garlic | linear | one head, minced
+1 kg pork-belly | linear
+500 g shrimp-paste | linear | bagoong alamang
+15 each birds-eye-chili | reduced | siling labuyo
+2 tbsp sugar | linear
+1 tsp black-pepper | reduced
+400 ml coconut-milk | linear
+
+steps
+2 min | active | frying-pan | Heat a frying pan over medium heat, then add the oil.
+4 min | active | frying-pan | When the oil is hot, add the onion and garlic and sauté until fragrant.
+10 min | active | frying-pan | Add the shrimp paste, chillies and pork belly and stir-fry until the pork is browned on all sides.
+1 min | active | frying-pan | Add the sugar and pepper.
+30 min | passive | frying-pan | Stir in the coconut milk and simmer until the meat is cooked through. Serve with cooked rice.

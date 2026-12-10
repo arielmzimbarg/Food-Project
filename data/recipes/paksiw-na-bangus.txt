@@ -1,0 +1,32 @@
+recipe paksiw-na-bangus
+name: Paksiw na Bangus (Milkfish Stewed in Vinegar)
+cuisine: filipino
+kind: fish
+servings: 6
+main: milkfish
+
+source-title: Cookbook:Paksiw na Bangus (Milkfish Stewed in Vinegar) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Paksiw_na_Bangus_(Milkfish_Stewed_in_Vinegar)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Paksiw_na_Bangus_(Milkfish_Stewed_in_Vinegar)&oldid=4494452
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already metric apart from 1/2 cup water, written as 120 ml in the steps. Chose 6 servings from the range 6-8. Wrote 2 heads of garlic as 20 cloves. Chose times inside the source's ranges. Reworded the steps. Added scaling rules.
+
+ingredients
+1 kg milkfish | linear | whole
+1 each carrot | linear | medium, sliced
+1 each bitter-melon | linear | medium, sliced
+20 each garlic | linear | two heads, lightly pressed
+3 each green-chili | reduced | large, halved
+1 tbsp salt | reduced
+1 tsp black-peppercorns | reduced
+180 ml white-vinegar | linear
+
+steps
+10 min | active | cutting-board, knife | Clean the milkfish: remove the scales, gallbladder and gills but leave the intestines and liver. Cut off the fins and tail, rinse, cut diagonally into 5 pieces and pat dry.
+2 min | active | large-pot | Put the carrot, bitter melon, garlic and chillies in a heavy pot.
+2 min | active | large-pot | Arrange the fish on top of the vegetables and sprinkle with the salt and peppercorns.
+8 min | passive | large-pot | Pour in the vinegar and 120 ml of water, cover and boil for 5 to 8 minutes.
+10 min | passive | large-pot | Reduce the heat and simmer gently for another 8 to 10 minutes.
+1 min | active | - | Serve with garlic rice or fried rice.

@@ -1,0 +1,30 @@
+recipe macaroni-and-cheese
+name: Macaroni and Cheese
+cuisine: american
+kind: pasta
+servings: 4
+main: macaroni
+
+source-title: Cookbook:Macaroni and Cheese I (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Macaroni_and_Cheese_I
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Macaroni_and_Cheese_I&oldid=4600879
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives. Chose 4 servings from the range 4-6 and Parmesan over Monterey Jack. The source lists the macaroni already boiled and gives no times; we added the boiling step and our own times. Reworded the steps. Added scaling rules.
+
+ingredients
+125 g butter | linear
+70 g flour | linear
+1 l milk | linear | heated
+125 g cheddar | linear
+125 g parmesan | linear | or Monterey Jack
+0.5 tsp cayenne | reduced | or to taste
+450 g macaroni | linear
+
+steps
+12 min | passive | large-pot | Boil the macaroni and drain it.
+4 min | active | saucepan | Make a roux with the butter and flour.
+6 min | active | saucepan | Add the heated milk and whisk until smooth to make a white sauce.
+3 min | active | saucepan | Mix in the cheeses and cayenne pepper.
+2 min | active | large-pot | Mix the cheese sauce into the cooked macaroni until well coated.

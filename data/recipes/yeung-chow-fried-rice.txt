@@ -1,0 +1,34 @@
+recipe yeung-chow-fried-rice
+name: Yeung Chow Fried Rice
+cuisine: chinese
+kind: rice
+servings: 7
+main: cooked-rice
+
+source-title: Cookbook:Yeung Chow Fried Rice (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Yeung_Chow_Fried_Rice
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Yeung_Chow_Fried_Rice&oldid=4525780
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives. Wrote 100 g of beaten egg as 2 eggs and 2 tbsp of diced jalapeño as 1 jalapeño. Corn oil is entered as vegetable oil. Chose step times within the source's 20 minutes. Reworded the steps. Added scaling rules.
+
+ingredients
+3 tbsp vegetable-oil | linear | corn oil
+2 tbsp garlic | linear | minced or finely chopped
+100 g bacon | linear | diced
+100 g shrimp | linear | diced
+50 g char-siu | linear | diced
+25 g green-onion | linear | diced
+50 g peas | linear
+2 each egg | linear | beaten
+600 g cooked-rice | linear | jasmine
+1 tbsp salt | reduced
+1 tbsp black-pepper | reduced
+1 each jalapeno | reduced optional | diced
+
+steps
+2 min | active | skillet | Heat the oil in a non-stick skillet and fry the garlic until golden brown.
+5 min | active | skillet | Add the bacon, shrimp and char siu and cook for 5 minutes.
+4 min | active | skillet | Add the green onion, peas and egg and cook until everything is cooked.
+3 min | active | skillet | Stir in the rice, salt, pepper and jalapeño.

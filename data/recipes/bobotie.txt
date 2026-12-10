@@ -1,0 +1,41 @@
+recipe bobotie
+name: Bobotie
+cuisine: south-african
+kind: beef
+servings: 6
+main: ground-beef
+
+source-title: Cookbook:Bobotie (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Bobotie
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Bobotie&oldid=4639600
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already metric. Chose beef over lamb and vinegar over lemon juice. Salt and pepper are "to taste" in the source; we chose 1 tsp and 1/4 tsp. Chose 40 minutes from the baking range 35-40. Reworded the steps. Added scaling rules.
+
+ingredients
+500 g ground-beef | linear | or lamb
+1 each onion | linear | finely chopped
+2 each bread | linear | slices
+125 ml milk | linear | for soaking the bread
+1 tbsp curry-powder | reduced
+1 tsp turmeric | reduced
+1 tbsp fruit-chutney | linear
+1 tbsp white-vinegar | linear | or lemon juice
+2 tbsp raisins | linear
+1 tbsp vegetable-oil | linear
+1 tsp salt | reduced | or to taste
+0.25 tsp black-pepper | reduced | or to taste
+2 each egg | linear | for the custard
+250 ml milk | linear | for the custard
+2 each bay-leaf | fixed
+
+steps
+2 min | active | bowl | Soak the bread in the 125 ml of milk and set aside.
+5 min | active | frying-pan | Heat the oil in a frying pan and sauté the onion until soft.
+8 min | active | frying-pan | Add the minced meat and cook until browned.
+2 min | active | frying-pan | Stir in the curry powder, turmeric, chutney, vinegar, raisins, salt and pepper.
+2 min | active | frying-pan | Squeeze the excess milk from the bread and mix the bread into the meat.
+2 min | active | baking-dish | Transfer the mixture to a greased baking dish.
+3 min | active | bowl, baking-dish | Beat the eggs with the 250 ml of milk and pour over the meat. Place the bay leaves on top.
+40 min | passive | oven, baking-dish | Bake at 180°C for 35 to 40 minutes, until the custard is set and lightly browned. Serve hot with yellow rice, vegetables or chutney.

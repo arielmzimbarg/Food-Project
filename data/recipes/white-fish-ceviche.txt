@@ -1,0 +1,35 @@
+recipe white-fish-ceviche
+name: White Fish Ceviche (Cebiche de Pescado)
+cuisine: peruvian
+kind: fish
+servings: 6
+main: white-fish
+
+source-title: Cookbook:White Fish Ceviche (Cebiche de Pescado) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:White_Fish_Ceviche_(Cebiche_de_Pescado)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:White_Fish_Ceviche_(Cebiche_de_Pescado)&oldid=4509863
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Used the metric amounts the source gives. Chose 6 servings from the range 6-8. Wrote 1 bunch of cilantro as 30 g; salt and pepper are "to taste" and we chose 1 tsp and 1/4 tsp. For the sides we wrote 3 lettuce leaves per plate as 18, read the source's corn count as pieces and entered 3 cobs (two 5 cm pieces per plate), and chose 5 sweet potatoes from 5-6. The source lists garlic and cilantro but never adds them; we add them with the seasoning and the onion. Reworded the steps. Added scaling rules.
+
+ingredients
+1.8 kg white-fish | linear | mahi-mahi works well
+8 each lime | linear | large, sour, juiced; enough juice to cover the fish
+3 each aji-limo | reduced | diced
+3 each habanero | reduced | or rocoto, finely diced
+1 tsp salt | reduced | or to taste
+0.25 tsp black-pepper | reduced | or to taste
+3 each onion | linear | large, julienned
+30 g cilantro | linear | one bunch, finely chopped
+1 each garlic | linear | clove, chopped
+18 each lettuce | linear | 3 leaves per plate
+3 each corn-cob | linear | cooked, cut into 5 cm pieces
+5 each sweet-potato | linear | boiled and peeled
+
+steps
+15 min | active | cutting-board, knife | Wash and debone the fish and cut it into chunks of about 1 cm.
+5 min | active | bowl | Season the fish with the salt, pepper, garlic, ají limo and habanero and pour over enough lime juice to cover it completely.
+5 min | passive | bowl | Let the fish marinate for a few minutes so the lime "cooks" it; too long will overcook it.
+2 min | active | bowl | Add the onion and cilantro and mix gently.
+5 min | active | - | Serve on a bed of lettuce with two pieces of corn on the cob and a portion of sweet potato.

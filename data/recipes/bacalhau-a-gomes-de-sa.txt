@@ -1,0 +1,35 @@
+recipe bacalhau-a-gomes-de-sa
+name: Bacalhau à Gomes de Sá (Salt Cod and Potato Casserole)
+cuisine: portuguese
+kind: fish
+servings: 6
+main: salt-cod
+
+source-title: Cookbook:Salt Cod and Potato Casserole (Bacalhau à Gomes de Sá) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Salt_Cod_and_Potato_Casserole_(Bacalhau_à_Gomes_de_Sá)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Salt_Cod_and_Potato_Casserole_(Bacalhau_à_Gomes_de_Sá)&oldid=4517424
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (2 lb cod to 900 g, 1 cup oil to 240 ml, inches to cm). The source gives no servings; we chose 6. Chose 20 hours from the soaking range 16-24. Oven temperature given in Celsius only. Added our own times for the steps the source does not time. Reworded the steps. Added scaling rules.
+
+ingredients
+900 g salt-cod | linear
+240 ml olive-oil | linear
+4 each onion | linear | medium, sliced
+1 tsp garlic | linear | finely chopped
+6 each potato | linear | medium
+20 each black-olive | linear
+6 each egg | linear | hard-boiled, sliced
+2 tbsp parsley | linear | finely chopped
+
+steps
+1200 min | passive | bowl | Starting the day before, soak the salt cod in water in the refrigerator for 16 to 24 hours, changing the water 3 or 4 times.
+25 min | passive | saucepan | Drain and rinse the cod. Put it in a saucepan with water to cover by 2.5 cm, bring to a boil and simmer for about 20 minutes, until it flakes easily with a fork.
+5 min | active | - | Drain the cod well and flake it coarsely, removing any skin and bones. Set aside.
+25 min | passive | large-pot | Boil the potatoes in their skins until a fork goes in easily but they are not soft.
+5 min | active | cutting-board, knife | Drain, cool and peel the potatoes and cut them into 6 mm slices.
+10 min | active | frying-pan | Heat half of the olive oil in a heavy frying pan over medium-high heat for two minutes. Add the onion and sauté for 6 to 7 minutes until translucent and slightly brown. Stir in the garlic and take off the heat.
+5 min | active | casserole | Lay half the potatoes in a casserole, cover with half the cod and then half the onion. Repeat with the rest and drizzle the remaining olive oil over the top.
+20 min | passive | oven, casserole | Bake at 200°C for about 20 minutes, until the top is lightly browned.
+2 min | active | - | Garnish with the olives and egg slices and sprinkle with the parsley. Serve from the casserole.

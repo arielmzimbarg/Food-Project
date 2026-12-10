@@ -46,7 +46,7 @@ fn recipes(ingredients: &[Ingredient]) -> Vec<Recipe> {
 fn sample_recipes_load_validate_and_write_back_identically() {
     let ingredients = ingredients();
     let files = recipe_files();
-    assert!(files.len() >= 10, "only {} recipe files", files.len());
+    assert!(files.len() >= 40, "only {} recipe files", files.len());
     for path in &files {
         let recipe = load_recipe(path, &ingredients)
             .unwrap_or_else(|e| panic!("sample recipe does not load:\n{}", show(&e)));
@@ -86,6 +86,35 @@ fn the_sample_set_has_the_promised_spread() {
         cuisines.len(),
         cuisines.into_iter().collect::<Vec<_>>().join(", ")
     );
+}
+
+/// The kinds of food a user can pick. Each must offer a real choice.
+const KINDS_WITH_A_FULL_CHOICE: [&str; 8] = [
+    "chicken", "beef", "pork", "fish", "egg", "rice", "pasta", "beans",
+];
+
+#[test]
+fn every_main_kind_has_at_least_five_dishes_from_different_regions() {
+    let ingredients = ingredients();
+    let recipes = recipes(&ingredients);
+    let mut report = Vec::new();
+    for kind in KINDS_WITH_A_FULL_CHOICE {
+        let dishes: Vec<&Recipe> = recipes.iter().filter(|r| r.kind == kind).collect();
+        let cuisines: BTreeSet<&str> = dishes.iter().map(|r| r.cuisine.as_str()).collect();
+        assert!(dishes.len() >= 5, "{kind}: only {} dishes", dishes.len());
+        assert!(cuisines.len() >= 4, "{kind}: only {} cuisines: {cuisines:?}", cuisines.len());
+        report.push(format!("{kind} {}/{}", dishes.len(), cuisines.len()));
+    }
+    // Every recipe has a kind from the known list.
+    for recipe in &recipes {
+        assert!(
+            KINDS_WITH_A_FULL_CHOICE.contains(&recipe.kind.as_str()) || recipe.kind == "vegetable",
+            "{}: unknown kind '{}'",
+            recipe.id.0,
+            recipe.kind
+        );
+    }
+    println!("dishes and cuisines per kind: {}", report.join(", "));
 }
 
 #[test]

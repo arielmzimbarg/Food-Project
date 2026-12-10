@@ -1,0 +1,28 @@
+recipe mexican-rice
+name: Mexican Rice
+cuisine: mexican
+kind: rice
+servings: 5
+main: rice
+
+source-title: Cookbook:Mexican Rice I (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Mexican_Rice_I
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Mexican_Rice_I&oldid=4493781
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted to metric (1 cup rice to 185 g, 1 cup chopped tomatoes to 180 g, 2 cups water to 480 ml). Chose 5 servings from the range 5-6. Canola oil is entered as vegetable oil. Added our own times for the frying steps. Reworded the steps. Added scaling rules.
+
+ingredients
+3 tbsp vegetable-oil | linear | canola
+185 g rice | linear | white, uncooked and unwashed
+0.5 each onion | linear | chopped
+0.5 each bell-pepper | linear | green, chopped
+180 g tomato | linear | chopped; drained if canned
+1 tsp salt | reduced
+0.5 tsp ground-cumin | reduced
+
+steps
+6 min | active | large-pan | Over medium-high heat, fry the dry rice in the oil until golden brown, stirring often.
+3 min | active | large-pan | Add the onion and green pepper and cook until slightly softened.
+20 min | passive | large-pan | Add the tomatoes, salt, cumin and 480 ml of water. Cover and cook for 20 minutes on low heat.

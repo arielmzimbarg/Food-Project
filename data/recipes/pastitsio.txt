@@ -1,0 +1,48 @@
+recipe pastitsio
+name: Pastitsio (Greek Pasta Casserole)
+cuisine: greek
+kind: pasta
+servings: 8
+main: macaroni
+
+source-title: Cookbook:Pasta Casserole (Pastitsio) (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Pasta_Casserole_(Pastitsio)
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Pasta_Casserole_(Pastitsio)&oldid=4534929
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Converted cups to metric (1/3 cup tomato paste to 90 g, 1/2 cup flour to 65 g, 3.5 cups milk to 840 ml, cheese cups to ml). Chose 425 g tomatoes from the range 400-450 g. Minced meat is entered as ground beef; chose Parmesan over feta. The source gives no servings and few times; we chose 8 servings and our own times. Merged the 23 steps. Reworded the steps. Added scaling rules.
+
+ingredients
+2 tbsp olive-oil | linear
+2 each onion | linear | medium, chopped
+750 g ground-beef | linear
+425 g canned-tomato | linear | chopped, with the liquid
+90 g tomato-paste | linear
+60 ml white-wine | linear | dry
+1 tbsp beef-stock-powder | reduced
+0.5 tsp ground-cinnamon | reduced
+1 each egg | linear | lightly beaten, for the meat sauce
+100 g butter | linear
+65 g flour | linear | plain
+840 ml milk | linear
+240 ml parmesan | linear | freshly grated, for the white sauce
+2 each egg | linear | yolks only, for the white sauce
+250 g macaroni | linear | or Greek pastitsio noodles
+2 each egg | linear | lightly beaten, for the pasta
+180 ml parmesan | linear | freshly grated, or feta, for the pasta
+2 tbsp breadcrumbs | linear | stale
+
+steps
+5 min | active | saucepan | For the meat sauce, heat the olive oil in a pan and sauté the onions until translucent.
+8 min | active | saucepan | Add the meat and cook until well browned.
+25 min | passive | saucepan | Add the tomatoes with their liquid, the tomato paste, 120 ml of water, the wine, stock powder and cinnamon. Simmer uncovered until thick.
+15 min | passive | bowl | Move the sauce to a bowl to cool, then stir in the beaten egg.
+5 min | active | saucepan | For the white sauce, melt the butter in a pan, add the flour and stir over the heat until bubbling.
+8 min | active | saucepan | Off the heat, gradually add the milk. Return to the heat and cook until the sauce bubbles and thickens, then stir in the 240 ml of Parmesan until smooth.
+5 min | passive | bowl | Move the white sauce to a bowl, cool slightly and mix in the egg yolks.
+12 min | passive | large-pot | Boil the pasta following the packet until tender, then drain.
+2 min | active | bowl | Mix the hot pasta with the 180 ml of cheese and the 2 beaten eggs.
+5 min | active | baking-dish | Grease a 2.5 litre baking dish. Press in the pasta, top with the meat sauce, pour over the white sauce and smooth the top. Sprinkle with the breadcrumbs.
+60 min | passive | oven, baking-dish | Bake in a preheated oven at 180°C for 1 hour, until golden brown.
+10 min | passive | - | Let it rest for at least 10 minutes before serving.

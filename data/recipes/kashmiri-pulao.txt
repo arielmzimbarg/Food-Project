@@ -1,0 +1,41 @@
+recipe kashmiri-pulao
+name: Kashmiri Pulao
+cuisine: indian
+kind: rice
+servings: 4
+main: rice
+
+source-title: Cookbook:Kashmiri Pulao (Wikibooks Cookbook)
+source-url: https://en.wikibooks.org/wiki/Cookbook:Kashmiri_Pulao
+source-permalink: https://en.wikibooks.org/w/index.php?title=Cookbook:Kashmiri_Pulao&oldid=4522413
+source-license: CC-BY-SA-4.0
+source-author: Wikibooks contributors
+source-retrieved: 2026-12-10
+source-changes: Already metric apart from spoons; wrote a pinch as 1/8 tsp. Chose ghee over butter, 2 bay leaves over the cinnamon tree leaf, and 4 saffron strands from the range 3-4. The source lists the rice already cooked; we added a step for cooking it. Merged steps and chose step times within the source's 40 minutes. Reworded the steps. Added scaling rules.
+
+ingredients
+3 tbsp ghee | linear | or butter
+5 each cloves | reduced
+4 each green-cardamom | reduced | pods
+2 each bay-leaf | fixed | or 1 cinnamon tree leaf
+1 each onion | linear | small, thinly sliced
+1.5 tsp ginger-garlic-paste | linear
+2 each green-chili | reduced | split lengthwise
+0.125 tsp salt | reduced | a pinch, or to taste
+4 each saffron | reduced | strands
+1 tbsp milk | linear
+500 g rice | linear | basmati or other long grain, cooked and drained
+100 g dried-dates | linear | pitted and thinly sliced
+50 g raisins | linear | white
+50 g cashews | linear
+50 g pistachios | linear
+50 g almonds | linear | blanched and diced
+
+steps
+15 min | passive | large-pot | Cook the rice and drain it.
+2 min | active | wok | Heat the ghee in a large, wide pan or wok and add the cloves, cardamom and bay leaves.
+5 min | active | wok | Add the onion and fry until it just begins to brown.
+2 min | active | wok | Add the ginger-garlic paste and chillies and fry for about 1 minute, then toss in the dates, raisins and nuts. Add salt to taste and turn the heat down to low.
+2 min | active | bowl | Soak the saffron in the milk, mixing until the milk turns orange.
+5 min | active | wok | Add the cooked rice and sprinkle the saffron milk on top. Stir very carefully, so the grains do not break, until the colour is even and the rice is hot.
+1 min | active | - | Add more ghee if you like and serve with a gravy such as a basic tomato gravy.
