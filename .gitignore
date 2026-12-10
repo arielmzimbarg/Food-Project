@@ -1,0 +1,21 @@
+# Cargo build output, at the workspace root and inside every crate
+target/
+**/target/
+
+# Rust / toolchain leftovers
+**/*.rs.bk
+*.pdb
+*.profraw
+*.profdata
+
+# Generated run output
+/run-output/
+*.log
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
