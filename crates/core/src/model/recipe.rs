@@ -13,14 +13,29 @@ pub struct RecipeId(pub String);
 #[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub struct EquipmentId(pub String);
 
+/// An exact fraction, `num / den`.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub struct Ratio {
+    pub num: u32,
+    pub den: u32,
+}
+
+impl Ratio {
+    /// One half: the default factor for [`ScalingRule::Reduced`].
+    pub const HALF: Ratio = Ratio { num: 1, den: 2 };
+}
+
 /// How one ingredient line changes when the number of servings changes.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub enum ScalingRule {
     /// Proportional to servings. Meat, vegetables, liquids.
     Linear,
-    /// Grows and shrinks more slowly than servings. Salt, spices, strong
-    /// seasonings. (The exact rule is logic, defined in the scaling step.)
-    Reduced,
+    /// Follows only part of the change in servings. Salt, spices, strong
+    /// seasonings. The factor says how much of the change is followed:
+    /// with 1/2, doubling the servings gives 1.5x and halving gives
+    /// 0.75x. The factor must be in lowest terms and satisfy
+    /// `0 < num <= den`. The default is [`Ratio::HALF`].
+    Reduced(Ratio),
     /// Does not change. One bay leaf, oil to coat the pan.
     Fixed,
 }
@@ -83,8 +98,10 @@ pub enum License {
 pub struct Source {
     /// Title of the source work or page.
     pub title: String,
-    /// Link to the exact page.
+    /// Link to the page as it is today.
     pub url: String,
+    /// Permanent link to the exact version of the page that was read.
+    pub permalink: String,
     pub license: License,
     /// Author or authors as the source credits them.
     pub author: String,

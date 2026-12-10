@@ -20,7 +20,8 @@ pub use market::{
 pub use money::Centavos;
 pub use quantity::{BaseQty, Dimension, Measure, Micro, Unit};
 pub use recipe::{
-    Attention, EquipmentId, License, Recipe, RecipeId, RecipeLine, ScalingRule, Source, Step,
+    Attention, EquipmentId, License, Ratio, Recipe, RecipeId, RecipeLine, ScalingRule, Source,
+    Step,
 };
 
 #[cfg(test)]
@@ -76,7 +77,7 @@ mod tests {
                         amount: Micro(500_000),
                         unit: Unit::Teaspoon,
                     },
-                    scaling: ScalingRule::Reduced,
+                    scaling: ScalingRule::Reduced(Ratio::HALF),
                     optional: false,
                     note: String::new(),
                 },
@@ -90,6 +91,7 @@ mod tests {
             source: Source {
                 title: "Example".to_string(),
                 url: "https://example.invalid/".to_string(),
+                permalink: "https://example.invalid/?oldid=1".to_string(),
                 license: License::Cc0,
                 author: "Nobody".to_string(),
                 retrieved: "2026-12-10".to_string(),
